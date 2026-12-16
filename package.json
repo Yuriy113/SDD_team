@@ -1,0 +1,14 @@
+{
+  "name": "sdd-framework",
+  "version": "1.0.0",
+  "description": "Spec-Driven Development skills and OpenCode plugin bootstrap",
+  "type": "module",
+  "main": "./.opencode/plugins/sdd.js",
+  "keywords": [
+    "opencode-plugin",
+    "skills",
+    "sdd",
+    "spec-driven-development",
+    "workflow"
+  ]
+}
