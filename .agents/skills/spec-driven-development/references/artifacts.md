@@ -105,6 +105,47 @@ Status: `open | resolved | deferred | rejected`
 
 Severities: `BLOCKER`, `MAJOR`, `MINOR`, `SUGGESTION`.
 
+## Review scope (`reviews/REVIEW-SCOPE.yaml`)
+
+```yaml
+task: TASK-001
+spec_version: 1.0
+spec_sha256: <sha256>
+decision_owner: owner-analyst
+areas:
+  - id: requirements
+    trigger: requirements or acceptance criteria changed
+    selected_roles: [analyst]
+    status: covered
+    rationale: <reason>
+excluded_roles: []
+delta_sections: []
+reused_reports: []
+```
+
+For every large task, record affected areas, selected and excluded roles, rationale and coverage status before review. A delta-review also records changed sections and linked `REQ`/`AC` identifiers.
+
+## Review input manifest (`reviews/REVIEW-INPUT-MANIFEST.yaml`)
+
+```yaml
+spec_sha256: <sha256>
+inputs:
+  - path: docs/tasks/TASK-001-slug/01-spec.md
+    sha256: <sha256>
+    requirements: [REQ-001]
+    criteria: [AC-001]
+    constraints: []
+referenced_rules:
+  - path: .agents/skills/spec-driven-development/SKILL.md
+    sha256: <sha256>
+reuse:
+  - report: reviews/CF-001-analyst.md
+    status: reused
+    reason: <why the prior conclusion remains valid>
+```
+
+Reuse is invalidated by a change to a linked requirement, acceptance criterion, constraint, referenced rule, risk profile or input hash. Store the manifest with the review artifacts.
+
 ## 04-qa-report.md
 
 ```markdown

@@ -1,0 +1,36 @@
+task: TASK-001
+spec_version: 1.1
+spec_sha256: fd64e524ae7a9c6854b3735bf6de37732e2d5fbbb75d8fef092264993f4868c8
+inputs:
+  - path: docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md
+    sha256: fd64e524ae7a9c6854b3735bf6de37732e2d5fbbb75d8fef092264993f4868c8
+    requirements: [REQ-001, REQ-002, REQ-007, REQ-008, REQ-009, REQ-010, REQ-013, REQ-016]
+    criteria: [AC-001, AC-002, AC-003, AC-004, AC-005, AC-024, AC-025, AC-026, AC-027, AC-028, AC-029, AC-030, AC-033, AC-039]
+    constraints: [NFR-001, NFR-003]
+  - path: .agents/skills/spec-driven-development/SKILL.md
+    sha256: 83e6a424a31d1f7b6800dc6721bb47fa2868a9e2ab026991ce5d8f19c68cc753
+    requirements: []
+    criteria: []
+    constraints: [risk-based-review, delta-review, review-scope, input-manifest]
+  - path: docs/tasks/TASK-001-bootstrap-skill-compatibility/reviews/REVIEW-SCOPE.yaml
+    sha256: 29a3f4e5c537969117934e243ef2caac9a09c02b5db11b10c639c7388feb9374
+    requirements: [REQ-016]
+    criteria: [AC-039]
+    constraints: [selected-roles, excluded-roles, coverage-status]
+  - path: .agents/skills/spec-driven-development/references/artifacts.md
+    sha256: b95e2d6034142fd780713694302bb6d3fb739cb9172d6b068a0da9d6deab2925
+    requirements: []
+    criteria: []
+    constraints: [review-scope-template, input-manifest-template]
+  - path: sdd-framework-overview.md
+    sha256: 9bd9a7eef2d1bd6181c6a60f74d207b2b5439ff11a301b37cfb1156b5f896d86
+    requirements: []
+    criteria: []
+    constraints: [adaptive-process, quality-gates]
+referenced_rules:
+  - path: .agents/skills/spec-driven-development/SKILL.md
+    sha256: 83e6a424a31d1f7b6800dc6721bb47fa2868a9e2ab026991ce5d8f19c68cc753
+reuse: []
+evidence:
+  - path: docs/tasks/TASK-001-bootstrap-skill-compatibility/reviews/STRUCTURAL-CHECK-v1.1.md
+    type: structural-check

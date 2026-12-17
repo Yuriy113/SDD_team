@@ -1,0 +1,31 @@
+task: TASK-001
+spec_version: 1.1
+spec_sha256: fd64e524ae7a9c6854b3735bf6de37732e2d5fbbb75d8fef092264993f4868c8
+decision_owner: product-owner
+areas:
+  - id: requirements-and-governance
+    trigger: lifecycle, gate and review-policy rules changed
+    selected_roles: [system-analyst, framework-manager, framework-reviewer]
+    status: covered
+    rationale: v1.1 formalizes risk-based review selection and reuse rules
+  - id: verification-and-evidence
+    trigger: review evidence and structural checks changed
+    selected_roles: [qa-engineer]
+    status: covered
+    rationale: v1.1 defines pre-review checks and evidence fields
+  - id: architecture-and-platform-integration
+    trigger: no adapter, hook or public integration contract changed in v1.0
+    selected_roles: []
+    status: excluded
+    rationale: v1.1 changes review governance only. Reopen if architecture or adapter behavior changes.
+  - id: runtime-and-validators
+    trigger: no delivered runtime code or validator contract changed in v1.0
+    selected_roles: []
+    status: excluded
+    rationale: implementation remains blocked pending requirements and plan approval
+excluded_roles: [product-analyst, architect, integration-engineer, framework-developer]
+delta_sections:
+  - "Согласованные организационные решения"
+  - "План независимой проверки требований"
+  - "Открытые вопросы"
+reused_reports: []

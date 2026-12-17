@@ -1,0 +1,136 @@
+version: 1
+specifications:
+  - id: SPEC-001
+    title: Product Vision
+    path: docs/specifications/product-vision.md
+    version: 0.1
+    status: draft
+requirements:
+  - id: REQ-001
+    title: Собственная разработка по SDD
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-002
+    title: Разделение внутренних и универсальных инструкций
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-003
+    title: Переносимые идентификаторы встроенных скиллов
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-004
+    title: Валидный frontmatter скиллов
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-005
+    title: Надёжная регистрация и активация в OpenCode
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-006
+    title: Автоматическое предотвращение регрессий
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-007
+    title: Актуальная документация и история TASK-001
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-008
+    title: Обязательная активация обнаруженного SDD
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-009
+    title: Минимальный SDD-контекст дочернего агента
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-010
+    title: Проектные роли SDD_team
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-011
+    title: Начальный реестр спецификаций
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-012
+    title: Навигация по внутренней документации
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-013
+    title: Интерактивное согласование решений
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-014
+    title: Корректная обработка конфликтов skill ID
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-015
+    title: Отсутствие legacy-псевдонимов
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []
+  - id: REQ-016
+    title: Воспроизводимый risk-based review
+    status: draft
+    specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
+    tasks: [TASK-001]
+    contracts: []
+    tests: []
+    evidence: []

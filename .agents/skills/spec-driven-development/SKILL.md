@@ -25,7 +25,7 @@ Classify the task before starting:
 |---|---|---|
 | `small` | Local bugfix, docs/config fix | Mini requirements → implementation → verification → docs/history sync → human final approval |
 | `medium` | Change to an existing scenario or small module | Requirements → profile review by affected roles → refinement → contract if needed → human approval (when plan/contract produced) → implementation → independent code review → scoped QA → docs/history sync → human final approval |
-| `large` | New functionality across modules/layers, contract/DB/security changes | Full 11-stage lifecycle: requirements → cross-functional review (5 roles) → refinement → architecture/contracts → plan verification → human approval → implementation → independent code review → QA → docs/history sync → final approval |
+| `large` | New functionality across modules/layers, contract/DB/security changes | Full 11-stage lifecycle: requirements → risk-based cross-functional review → refinement → architecture/contracts → plan verification → human approval → implementation → independent code review → QA → docs/history sync → final approval |
 
 Classify as `large` if the change affects public contracts, database schema, security-sensitive behavior, or spans backend and frontend. Ask the user to confirm level when ambiguous. Raising the level is always allowed; lowering requires explicit human approval.
 
@@ -55,7 +55,7 @@ Common rules:
 Use `quality-gates` skill when evaluating any gate. A gate passes only when required artifacts exist, blocking findings are closed, approvals exist where required, and expert criteria are satisfied.
 
 1. **Requirements** (Owner/Analyst) → `01-spec.md` with `REQ-###`, `AC-###`, constraints, edge cases, open questions. Gate: clear enough for independent review.
-2. **Cross-Functional Review** (Analyst, Architect, Backend, Frontend, QA) or **Profile Review** (only affected roles for `medium`). Same spec version, independent reports under `reviews/`. Gate: all conclusions received and classified.
+2. **Cross-Functional Review** (roles selected by affected areas and risk) or **Profile Review** (only affected roles for `medium`). Same spec version, independent reports under `reviews/`. Before review, record a review-scope artifact with affected risk areas, selected and excluded roles, rationale, decision owner and coverage status. A large task must cover every material risk area, but does not require unused roles. For a substantial refinement, use a delta-review of changed sections and an input manifest. Prior conclusions may be reused only when the manifest, linked requirements/criteria, constraints, risk profile and referenced rules are unchanged. Gate: scope, manifest and all required conclusions are present and classified.
 3. **Requirements Refinement** (Owner/Analyst). Resolve every finding: accept, reject with rationale, or request information. Update spec version; re-review affected parts for substantial changes. Gate: no unresolved `BLOCKER`; blocking `MAJOR` resolved.
 4. **Architecture & Technical Contracts** (Architect) → `02-contract.md` with `CONTRACT-###`, DTOs, data model, interfaces, dependencies, task decomposition, testing requirements, risks. Gate: requirements mapped, contracts sufficiently defined.
 5. **Plan Verification** (independent reviewers). Adversarial check: requirements coverage, consistency, edge cases, architecture, contracts, dependencies, testability, traceability, risks. Gate: no unresolved `BLOCKER`/`MAJOR`.
@@ -95,7 +95,7 @@ If implementation reveals that requirements or contracts must change:
 
 ## Working Model
 
-- You may act as multiple roles across stages, but preserve independence where required: perform Cross-Functional Review and Code Review in separate fresh contexts/subagents (or separate explicit passes with no shared mutable context), and write independent review files before merging.
+- You may act as multiple roles across stages, but preserve independence where required: perform Cross-Functional Review and Code Review in separate fresh contexts/subagents (or separate explicit passes with no shared mutable context), and write independent review files before merging. Select review roles by affected areas and risk, and record the selection in the review-scope artifact. Use automated structural checks before expert review, and pass each reviewer only the relevant context and changed sections when a delta-review is sufficient. Context minimization here is a review-package procedure; it does not define the deferred Context Management feature.
 - Ask the human at approval gates and for substantial contract changes.
 - Keep artifacts concise and useful; adapt depth to task level without dropping mandatory quality checks.
 - Templates and artifact formats: read `references/artifacts.md` in this skill directory.
