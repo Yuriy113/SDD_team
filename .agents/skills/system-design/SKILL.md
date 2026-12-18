@@ -1,5 +1,5 @@
 ---
-name: System Design
+name: system-design
 description: Design architecture and implementation plan from approved requirements
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: Architecture Review
+name: architecture-review
 description: Assess feasibility, consistency and risks of architecture and plan
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: Database Design
+name: database-design
 description: Design data models, constraints and migrations with integrity and rollback considerations
 ---
 

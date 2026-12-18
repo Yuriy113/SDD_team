@@ -1,5 +1,5 @@
 ---
-name: Frontend Performance Review
+name: frontend-performance-review
 description: Review frontend changes for rendering, bundle and runtime performance risks
 ---
 

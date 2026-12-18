@@ -1,5 +1,5 @@
 ---
-name: Test Strategy
+name: test-strategy
 description: Define risk-based verification strategy for a task
 ---
 

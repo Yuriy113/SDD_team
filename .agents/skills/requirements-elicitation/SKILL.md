@@ -1,5 +1,5 @@
 ---
-name: Requirements Elicitation
+name: requirements-elicitation
 description: Elicit complete requirements, constraints, edge cases and open questions
 ---
 

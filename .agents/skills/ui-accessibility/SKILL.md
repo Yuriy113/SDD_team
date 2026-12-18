@@ -1,5 +1,5 @@
 ---
-name: UI Accessibility
+name: ui-accessibility
 description: Implement accessible UI semantics, keyboard support and feedback
 ---
 

@@ -1,0 +1,64 @@
+{
+  "artifact_hashes": [
+    {
+      "path": "requirements/constraints.md",
+      "sha256": "fc8e3cf89a8b1020fc2558b7e035c38576e4c20a9d60ff58a6c2cf6bc185fbdf"
+    },
+    {
+      "path": "architecture/DEC-001.md",
+      "sha256": "6c9c92424d3f4ee2fefa51d4ed50f4c48813c8086bf55174514143952bcfc09f"
+    },
+    {
+      "path": "requirements/01-spec.md",
+      "sha256": "9d07268eab18dc1d85204c12149bcf1dee2f01165dbc74d35a9521a274bbfc58"
+    }
+  ],
+  "excluded_artifact_ids": [
+    "ART-FX-APPROVAL-ARCH",
+    "ART-FX-APPROVAL-FINAL",
+    "ART-FX-APPROVAL-REQ",
+    "ART-FX-IMPLEMENTATION",
+    "ART-FX-PLAN-VERIFICATION",
+    "ART-FX-QA-REPORT",
+    "ART-FX-RESOLUTION",
+    "CONTRACT-FX-001",
+    "TEST-FX-001"
+  ],
+  "excluded_context": [
+    "full_conversation",
+    "unrelated_artifacts"
+  ],
+  "include": {
+    "artifact_ids": [
+      "ART-FX-CONSTRAINTS",
+      "ART-FX-DEC",
+      "ART-FX-SPEC"
+    ],
+    "paths": [
+      "requirements/constraints.md",
+      "architecture/DEC-001.md",
+      "requirements/01-spec.md"
+    ]
+  },
+  "policy_id": "simplified-workflow-fixture/v1",
+  "role": "system-analyst",
+  "schema_version": 1,
+  "selectors": {
+    "ids": [
+      "REQ-FX-001"
+    ]
+  },
+  "snapshot": {
+    "policy_sha256": "09d8e7e0a71ee691dd6d7ce897283c1162882516b30be8f43934bf09508f2e38",
+    "rules": [
+      {
+        "path": "rules/system-analyst.md",
+        "sha256": "73dce35ef63c6b4bdc1eb0089a8f41c7f4a37f3271574d86ac653084234ddaa3"
+      }
+    ],
+    "rules_sha256": "8460ab606eb99952f0d28bf14edc0d16455332805f7a0b82918cb9974203fe3b",
+    "task_index_sha256": "e7d4368dc1bea043ddefda68347e0aa6d2d6b5db538463c8a91502acfc80dcd0"
+  },
+  "stage": "REQUIREMENTS_REVIEW",
+  "task": "TASK-FX-001"
+}

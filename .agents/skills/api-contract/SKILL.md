@@ -1,5 +1,5 @@
 ---
-name: API Contract
+name: api-contract
 description: Define APIs, DTOs, errors and integration contracts precisely
 ---
 

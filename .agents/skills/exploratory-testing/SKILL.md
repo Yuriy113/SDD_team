@@ -1,5 +1,5 @@
 ---
-name: Exploratory Testing
+name: exploratory-testing
 description: Probe edge cases, integration behavior and unanticipated failures
 ---
 

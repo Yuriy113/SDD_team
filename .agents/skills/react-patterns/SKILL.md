@@ -1,5 +1,5 @@
 ---
-name: React Patterns
+name: react-patterns
 description: Apply consistent, maintainable React component patterns
 ---
 

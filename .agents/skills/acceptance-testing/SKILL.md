@@ -1,5 +1,5 @@
 ---
-name: Acceptance Testing
+name: acceptance-testing
 description: Verify each acceptance criterion against the integrated product
 ---
 

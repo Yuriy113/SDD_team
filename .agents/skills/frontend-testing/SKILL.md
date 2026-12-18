@@ -1,5 +1,5 @@
 ---
-name: Frontend Testing
+name: frontend-testing
 description: Test frontend user scenarios, states and error handling
 ---
 

@@ -1,0 +1,14 @@
+task: TASK-FX-001
+spec_version: '1'
+decision_owner: fixture-owner
+areas:
+  - id: workflow-requirements
+    trigger: requirements changed
+    selected_roles: [system-analyst]
+    status: covered
+    rationale: Synthetic example of one focused review.
+excluded_roles:
+  - role: security-reviewer
+    rationale: Synthetic fixture has no security scope.
+delta_sections: []
+reused_reports: []

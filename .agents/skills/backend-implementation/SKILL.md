@@ -1,5 +1,5 @@
 ---
-name: Backend Implementation
+name: backend-implementation
 description: Implement approved backend behavior and contracts cleanly
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: Backend TDD
+name: backend-tdd
 description: Drive backend implementation with tests and verification cycles
 ---
 

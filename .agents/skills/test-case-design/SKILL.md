@@ -1,5 +1,5 @@
 ---
-name: Test Case Design
+name: test-case-design
 description: Design positive, negative and boundary test cases from criteria
 ---
 

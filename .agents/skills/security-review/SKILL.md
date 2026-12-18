@@ -1,5 +1,5 @@
 ---
-name: Security Review
+name: security-review
 description: Review backend changes for security risks and unsafe handling
 ---
 

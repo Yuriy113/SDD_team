@@ -1,0 +1,16 @@
+task_id: TASK-003
+change_request: CR-001
+gate: change_request_implementation
+decision: approved
+approved_by: human
+approved_at: 2026-12-18T07:15:58Z
+resulting_state: IMPLEMENTATION
+implementation_authorized: true
+locked_artifacts:
+  - path: 01-spec.md
+    version: '0.5'
+    sha256: 2bcabda2c5c7c68d39617f09ac0ab90b7fb6480d8b8843b28480ffa94171e548
+  - path: 02-contract.md
+    version: '0.5'
+    sha256: f72db87b66e21f446cb83cb83b047c35259e0764a664d6b0c5144eaddccaf855
+note: Human approved CR-001 in session after delta review; implementation authorized for PLAN-011.

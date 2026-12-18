@@ -1,0 +1,21 @@
+spec_sha256: 9d07268eab18dc1d85204c12149bcf1dee2f01165dbc74d35a9521a274bbfc58
+inputs:
+  - path: requirements/01-spec.md
+    sha256: 9d07268eab18dc1d85204c12149bcf1dee2f01165dbc74d35a9521a274bbfc58
+    requirements:
+      - REQ-FX-001
+    criteria:
+      - AC-FX-001
+    constraints:
+      - NFR-FX-001
+referenced_rules:
+  - path: rules/system-analyst.md
+    sha256: 73dce35ef63c6b4bdc1eb0089a8f41c7f4a37f3271574d86ac653084234ddaa3
+delta_sections:
+  - section: Requirements
+    requirements:
+      - REQ-FX-001
+    criteria:
+      - AC-FX-001
+    sha256: 9d07268eab18dc1d85204c12149bcf1dee2f01165dbc74d35a9521a274bbfc58
+reuse: []

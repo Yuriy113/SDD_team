@@ -1,0 +1,44 @@
+task: TASK-003
+change_request: CR-001
+spec_version: '0.5'
+spec_sha256: 2bcabda2c5c7c68d39617f09ac0ab90b7fb6480d8b8843b28480ffa94171e548
+decision_owner: product-owner
+areas:
+  - id: skill-naming-requirement
+    trigger: new REQ-029, AC-056, AC-057 added
+    selected_roles: [system-analyst]
+    status: covered
+    rationale: Проверка полноты и проверяемости нового требования о именах скиллов.
+  - id: opencode-compatibility
+    trigger: skill frontmatter name and README customization example changed
+    selected_roles: [architect]
+    status: covered
+    rationale: Совместимость с правилом OpenCode lowercase-hyphen id и плагином регистрации скиллов.
+  - id: automated-validation
+    trigger: new automated frontmatter test TEST-035 and updated TEST-033/TEST-034
+    selected_roles: [qa]
+    status: covered
+    rationale: Проверка тестопригодности, негативных кейсов, обновлённой матрицы и интеграции в npm test.
+  - id: matrix-traceability
+    trigger: AC-054/AC-055 ranges and TEST-033/TEST-034 assertions changed for REQ-029/TEST-035
+    selected_roles: [qa]
+    status: covered
+    rationale: Изменение матрицы TEST-ID и трассировки напрямую затрагивает проверку AC-055.
+excluded_roles:
+  - role: backend-reviewer
+    rationale: Нет изменений кода библиотеки или backend.
+  - role: frontend-reviewer
+    rationale: Нет frontend/UI изменений.
+  - role: security-reviewer
+    rationale: Нет изменений безопасности или внешних контрактов.
+delta_sections:
+  - section: Requirements (REQ-029, AC-056, AC-057)
+  - section: Acceptance Criteria (AC-054, AC-055 ranges updated)
+  - section: Contracts (CONTRACT-006)
+  - section: Testing Requirements (TEST-033, TEST-034, TEST-035)
+  - section: Implementation Plan (PLAN-011)
+  - section: Decisions (DEC-009)
+reused_reports:
+  - reports: [reviews/system-analyst-v0.1.md, reviews/architect-v0.1.md]
+    status: reused
+    reason: Unchanged base REQ-023–REQ-028 and v0.3 architecture remain valid outside CR-001 delta; all changed sections are covered by this delta review.

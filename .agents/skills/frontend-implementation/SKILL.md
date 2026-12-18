@@ -1,5 +1,5 @@
 ---
-name: Frontend Implementation
+name: frontend-implementation
 description: Implement approved frontend behavior, states and user scenarios
 ---
 

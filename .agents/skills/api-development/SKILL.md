@@ -1,5 +1,5 @@
 ---
-name: API Development
+name: api-development
 description: Implement API endpoints matching the approved contract
 ---
 

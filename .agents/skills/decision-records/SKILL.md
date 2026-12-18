@@ -1,5 +1,5 @@
 ---
-name: Decision Records
+name: decision-records
 description: Capture justified and traceable technical and product decisions for an SDD task
 ---
 

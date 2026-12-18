@@ -1,5 +1,5 @@
 ---
-name: Traceability Management
+name: traceability-management
 description: Maintain links between requirements, tasks, contracts, tests and evidence in the SDD specification registry
 ---
 

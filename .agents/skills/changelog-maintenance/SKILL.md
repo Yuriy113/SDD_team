@@ -1,5 +1,5 @@
 ---
-name: Changelog Maintenance
+name: changelog-maintenance
 description: Record task and project history for every codebase change in an SDD task
 ---
 
