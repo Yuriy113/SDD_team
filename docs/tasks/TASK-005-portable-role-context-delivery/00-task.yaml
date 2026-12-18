@@ -2,14 +2,14 @@ id: TASK-005
 schema_version: 1
 title: Portable Role Context Delivery
 level: large
-state: IMPLEMENTATION
+state: DONE
 owner: product-owner
 autonomy: supervised
 requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
 created: 2026-12-18
 updated: 2026-12-18
 specification_version: '0.2'
-framework_baseline: 027597b
+framework_baseline: cc003b0
 artifacts:
   - id: ART-005-SPEC
     kind: requirements
@@ -40,6 +40,30 @@ artifacts:
     artifact_schema_version: 1
     path_type: file
     path: approvals/architecture-gate.yaml
+    status: approved
+    version: '1'
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+  - id: ART-005-CHANGELOG
+    kind: changelog
+    artifact_schema_version: 1
+    path_type: file
+    path: 03-changelog.md
+    status: current
+    version: '1'
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+  - id: ART-005-QA-REPORT
+    kind: qa-report
+    artifact_schema_version: 1
+    path_type: file
+    path: 04-qa-report.md
+    status: passed
+    version: '1'
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+  - id: ART-005-FINAL-APPROVAL
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/final-approval.yaml
     status: approved
     version: '1'
     requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
@@ -94,3 +118,9 @@ architecture_gate:
     - path: reviews/PLAN-VERIFICATION-QA-RECHECK.md
       version: '1'
       sha256: ea988b3bd011610ac677509e8fbac7a65796e14cb16b79bb0804510e1be056a4
+
+final_approval:
+  status: approved
+  approved_by: human
+  approved_at: 2026-12-18T09:04:07Z
+  record: approvals/final-approval.yaml

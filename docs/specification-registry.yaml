@@ -262,3 +262,51 @@ requirements:
     contracts: []
     tests: [TEST-033]
     evidence: [test/workflow-docs.test.js]
+  - id: REQ-033
+    title: Portable role-context command
+    status: accepted
+    specs: [docs/tasks/TASK-005-portable-role-context-delivery/01-spec.md]
+    tasks: [TASK-005]
+    contracts: [docs/tasks/TASK-005-portable-role-context-delivery/02-contract.md]
+    tests: [TEST-037, TEST-038, TEST-040]
+    evidence: [src/context/role-context.js, test/role-context.test.js]
+  - id: REQ-034
+    title: Deterministic diagnostics and safe failure behavior
+    status: accepted
+    specs: [docs/tasks/TASK-005-portable-role-context-delivery/01-spec.md]
+    tasks: [TASK-005]
+    contracts: [docs/tasks/TASK-005-portable-role-context-delivery/02-contract.md]
+    tests: [TEST-038, TEST-039, TEST-040]
+    evidence: [src/context/role-context.js, test/role-context.test.js]
+  - id: REQ-035
+    title: OpenCode V1/V2 tool adapter
+    status: accepted
+    specs: [docs/tasks/TASK-005-portable-role-context-delivery/01-spec.md]
+    tasks: [TASK-005]
+    contracts: [docs/tasks/TASK-005-portable-role-context-delivery/02-contract.md]
+    tests: [TEST-041]
+    evidence: [src/context/opencode-adapter.js, .opencode/plugins/sdd.js, test/opencode-role-context.test.js]
+  - id: REQ-036
+    title: Agent-facing usage instructions
+    status: accepted
+    specs: [docs/tasks/TASK-005-portable-role-context-delivery/01-spec.md]
+    tasks: [TASK-005]
+    contracts: [docs/tasks/TASK-005-portable-role-context-delivery/02-contract.md]
+    tests: [TEST-042]
+    evidence: [.agents/AGENTS.md, .agents/skills/spec-driven-development/SKILL.md, README.md, test/role-context-docs.test.js]
+  - id: REQ-037
+    title: Automated verification
+    status: accepted
+    specs: [docs/tasks/TASK-005-portable-role-context-delivery/01-spec.md]
+    tasks: [TASK-005]
+    contracts: [docs/tasks/TASK-005-portable-role-context-delivery/02-contract.md]
+    tests: [TEST-037, TEST-038, TEST-039, TEST-040, TEST-041, TEST-042, TEST-043]
+    evidence: [test/role-context.test.js, test/opencode-role-context.test.js, test/role-context-docs.test.js, docs/tasks/TASK-005-portable-role-context-delivery/03-changelog.md, docs/tasks/TASK-005-portable-role-context-delivery/00-task.yaml]
+  - id: REQ-038
+    title: Documentation, traceability, and history sync
+    status: accepted
+    specs: [docs/tasks/TASK-005-portable-role-context-delivery/01-spec.md]
+    tasks: [TASK-005]
+    contracts: [docs/tasks/TASK-005-portable-role-context-delivery/02-contract.md]
+    tests: [TEST-043]
+    evidence: [docs/specification-registry.yaml, docs/CURRENT-STATE.md, docs/tasks/TASK-005-portable-role-context-delivery/03-changelog.md, docs/project-history/CHANGELOG.md, test/role-context-docs.test.js]

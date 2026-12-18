@@ -1,5 +1,42 @@
 # SDD_team Change History
 
+## TASK-005 — Final approval
+
+- **Date:** 2026-12-18
+- **Type:** `CHORE`
+- **Summary:** the human approved the TASK-005 result; the task moved to `DONE`, and final approval with locked hashes for the approved spec/contract, task changelog, QA report, and code review report was recorded in `approvals/final-approval.yaml`; `CURRENT-STATE.md`, task metadata, and history were synchronized.
+- **Requirements:** REQ-033–REQ-038 (AC-061–AC-073).
+- **Tests:** TEST-037–TEST-043.
+- **Verification:** `npm test` — 47/47; independent code review — `approved` (0 findings); independent QA — `passed` (0 defects); final approval — `approved`.
+
+## TASK-005 — Independent QA passed and docs sync
+
+- **Date:** 2026-12-18
+- **Type:** `DOCS`
+- **Summary:** independent QA verified AC-061–AC-073 and returned `passed` with 0 defects in `04-qa-report.md`; synchronized task changelog, `00-task.yaml` QA artifact and `FINAL_APPROVAL` state, `CURRENT-STATE.md`, and global history; recorded limitations (V2 mock-only evidence, no live OpenCode host or Windows shell execution).
+- **Requirements:** REQ-033–REQ-038 (AC-061–AC-073).
+- **Tests:** TEST-037–TEST-043.
+- **Verification:** `npm test` — 47/47; `04-qa-report.md` — `passed` (0 defects).
+
+## TASK-005 — Independent code review approved
+
+- **Date:** 2026-12-18
+- **Type:** `DOCS`
+- **Summary:** independent backend code review of the implementation found no findings (0 BLOCKER, 0 MAJOR, 0 MINOR) and returned `approved`; the report was recorded in `reviews/CODE-REVIEW.md`, the task changelog lists the review artifact, and the task moved to `QA`.
+- **Requirements:** REQ-033–REQ-038 (AC-061–AC-073).
+- **Tests:** TEST-037–TEST-043.
+- **Verification:** `npm test` — 47/47; `reviews/CODE-REVIEW.md` — `approved` (0 findings).
+
+## TASK-005 — Portable role context delivery implementation
+
+- **Date:** 2026-12-18
+- **Type:** `FEATURE`
+- **Summary:** implemented the portable role-context CLI and core executor in `src/context/role-context.js`, the OpenCode V1/V2 adapter in `src/context/opencode-adapter.js` with lazy plugin wiring, agent-facing markers and README instructions, and tests `TEST-037`–`TEST-043`; synchronized registry entries `REQ-033`–`REQ-038`, `CURRENT-STATE.md`, task changelog, history, task baseline `cc003b0`, and task state `CODE_REVIEW`.
+- **Requirements:** REQ-033–REQ-038 (AC-061–AC-073).
+- **Decisions:** DEC-005–DEC-008.
+- **Tests:** TEST-037–TEST-043 (`test/role-context.test.js`, `test/opencode-role-context.test.js`, `test/role-context-docs.test.js`).
+- **Verification:** `npm test` — 47/47; `TEST-037`–`TEST-043`; independent code review pending.
+
 ## TASK-004 — Final approval
 
 - **Date:** 2026-12-18

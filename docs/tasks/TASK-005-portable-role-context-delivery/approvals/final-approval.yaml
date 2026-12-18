@@ -1,0 +1,23 @@
+task_id: TASK-005
+gate: final_approval
+decision: approved
+approved_by: human
+approved_at: 2026-12-18T09:04:07Z
+resulting_state: DONE
+locked_artifacts:
+  - path: 01-spec.md
+    version: '0.2'
+    sha256: 8145f3fac76f22abe5c7d898fa756796937e1526af564bee8fa15cb64484e626
+  - path: 02-contract.md
+    version: '0.2'
+    sha256: b319288e6545d1fdf5c32bcbc465030a9eebc11aa1e2904905360172321b136b
+  - path: 03-changelog.md
+    version: '1'
+    sha256: 9b9df4484d07c290a16a078d9cc5b3744841304c37d051d4ff2024f09bfe6176
+  - path: 04-qa-report.md
+    version: '1'
+    sha256: 8d43faf45442fc5e4d1e486ab8210a214c9f354c9954253fcfa62d86f72c83df
+  - path: reviews/CODE-REVIEW.md
+    version: '1'
+    sha256: a34bee7f0818dbea27671cc8ddafea0e7093d574d04e1ae6facbf5276188c035
+note: Human confirmed final approval in session after reviewing the implementation, independent code review (approved, 0 findings), independent QA (passed, 0 defects), and documented limitations; npm test 47/47; TEST-037–TEST-043 passed; AC-061–AC-073 verified.

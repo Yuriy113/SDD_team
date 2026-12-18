@@ -13,6 +13,13 @@ For any feature, bugfix, refactor, or behavior change in this project, use Spec-
 9. Keep context minimal in every session: start from the current-state entry point or active task index and read only what the current stage needs.
 10. Write service artifacts in English; human-facing artifacts such as the specification (`01-spec.md`) are written in Russian only on explicit human request.
 
+<!-- sdd:role-context-delivery -->
+Role context delivery:
+- Before role work, run `node <framework>/src/context/role-context.js` (or call the OpenCode `sdd_role_context` tool) with explicit `--task`, `--role`, `--stage`, and `--policy` arguments and optional `--ids`/`--rules`.
+- Read only the selected artifact paths listed in manifest `include.paths`; when reading files directly, verify each file against `artifact_hashes` before use.
+- On any blocking diagnostic, stop and report the diagnostic; do not widen the context to the full task directory or unrelated artifacts.
+<!-- /sdd:role-context-delivery -->
+
 <!-- sdd:context-efficiency -->
 Context efficiency for every new session:
 - start-from-current-state: read `docs/CURRENT-STATE.md` or the active `00-task.yaml` first, not historical artifacts.
