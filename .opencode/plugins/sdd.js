@@ -7,7 +7,8 @@
  * - V2 loads the default export `{ id, setup }` (ctx.skill.transform registers
  *   skills; ctx.session.hook injects the bootstrap on context/compaction/generate).
  *
- * No external dependencies.
+ * Static imports use only Node built-ins; the role context adapter and
+ * OpenCode plugin SDK are loaded lazily and guarded.
  */
 
 import path from 'node:path';
@@ -128,7 +129,7 @@ const isChildSession = async (fetchSession, sessionID) => {
 };
 
 export const SddPlugin = async ({ client } = {}) => {
-  return {
+  const hooks = {
     config: async (config) => {
       if (Array.isArray(config.skills)) return;
       config.skills = config.skills || {};
@@ -156,6 +157,19 @@ export const SddPlugin = async ({ client } = {}) => {
       firstUser.parts.unshift({ ...ref, type: 'text', text: bootstrap });
     },
   };
+
+  try {
+    const { createRoleContextAdapter } = await import('../../src/context/opencode-adapter.js');
+    const adapter = createRoleContextAdapter();
+    const toolDefinition = await adapter.createV1Tool();
+    if (toolDefinition) {
+      hooks.tool = { sdd_role_context: toolDefinition };
+    }
+  } catch (error) {
+    console.error('[sdd-framework] failed to register sdd_role_context tool:', error);
+  }
+
+  return hooks;
 };
 
 async function setup(ctx) {
@@ -238,6 +252,14 @@ async function setup(ctx) {
     } catch (error) {
       console.error(`[sdd-framework] session hook registration failed (${hookName}):`, error);
     }
+  }
+
+  try {
+    const { createRoleContextAdapter } = await import('../../src/context/opencode-adapter.js');
+    const adapter = createRoleContextAdapter();
+    await adapter.registerV2(ctx);
+  } catch (error) {
+    console.error('[sdd-framework] failed to register sdd_role_context tool:', error);
   }
 }
 

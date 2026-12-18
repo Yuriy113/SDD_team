@@ -156,7 +156,23 @@ The entry skill uses a simplified single-pass review cycle: one focused review p
 
 For role work, an agent reads `00-task.yaml`, builds and verifies a context manifest with the context library, and reads only the selected `include.paths` (not the full conversation or unrelated artifacts). The synthetic example in `examples/simplified-workflow/` demonstrates the workflow, role policy and pinned manifests.
 
-Passing role packages into live OpenCode sessions is not yet wired into the plugin; that runtime adapter is a separate follow-up task planned to keep compatibility with OpenCode V1 and V2.
+Role packages are delivered in live sessions through the portable `role-context.js` command and the OpenCode `sdd_role_context` runtime adapter (V1 and V2 when supported), described in [Role context package](#role-context-package).
+
+### Role context package
+
+Deliver a verified role/stage package from any shell-capable agent:
+
+```bash
+node sdd-framework/src/context/role-context.js \
+  --task docs/tasks/TASK-005-portable-role-context-delivery \
+  --role backend-developer \
+  --stage IMPLEMENTATION \
+  --policy examples/context-policy.yaml \
+  --ids REQ-033,REQ-037 \
+  --rules 01-spec.md
+```
+
+The command accepts explicit `--task`, `--role`, `--stage`, `--policy`, and optional `--ids`/`--rules` arguments and prints JSON with `status`, the canonical `manifest`, and hash-verified `artifacts`; read only manifest `include.paths`. It performs no writes. In OpenCode, the same behavior is available through the `sdd_role_context` tool (V1 and V2 when the host supports tool transforms). No platform-specific files or plugins are required for Codex, Claude Code, or Cursor.
 
 ### Context efficiency and language policy
 

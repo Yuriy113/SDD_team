@@ -119,6 +119,13 @@ A role receives only the task index, its role/stage manifest and the selected ar
 
 Manifest fields used by the workflow: `include.artifact_ids`, `include.paths`, `excluded_context`, `excluded_artifact_ids`, `artifact_hashes`, `snapshot`. `excluded_context` includes `full_conversation` and `unrelated_artifacts`; other roles' review reports are excluded by policy deny rules and listed in `excluded_artifact_ids` when not selected. Do not add new manifest fields or pass the whole task directory as a fallback.
 
+<!-- sdd:role-context-delivery -->
+Role context delivery:
+- Call `node <framework>/src/context/role-context.js` with explicit `--task`, `--role`, `--stage`, `--policy`, and optional `--ids`/`--rules`; in OpenCode, call the `sdd_role_context` tool with the same arguments.
+- Read only the manifest `include.paths`; when reading files directly, verify each file against `artifact_hashes`.
+- On a blocking diagnostic, stop and report it; do not widen the context.
+<!-- /sdd:role-context-delivery -->
+
 ## Lifecycle and Gates
 
 Use `quality-gates` skill when evaluating any gate. A gate passes only when required artifacts exist, blocking findings are closed, approvals exist where required, and expert criteria are satisfied.

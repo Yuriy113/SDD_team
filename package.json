@@ -15,6 +15,7 @@
     "workflow"
   ],
   "dependencies": {
+    "@opencode-ai/plugin": "^1.19.6",
     "yaml": "^2.9.0"
   }
 }
