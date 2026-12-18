@@ -1,15 +1,15 @@
-# Внутренняя документация SDD_team
+# SDD_team Internal Documentation
 
-Документы в `docs/` описывают разработку и историю самого SDD_team. Они не входят в универсальный bootstrap и не должны автоматически передаваться проектам-потребителям.
+Documents in `docs/` describe the development and history of SDD_team itself. They are not part of the universal bootstrap and must not be passed automatically to consumer projects.
 
-## Основные документы
+## Main documents
 
-- [Текущее состояние и следующий шаг](CURRENT-STATE.md) — точка входа для возобновления работы после перерыва.
-- [Реестр спецификаций и требований](specification-registry.yaml) — навигационные ссылки между спецификациями, требованиями и задачами.
-- [Видение продукта](specifications/product-vision.md) — черновое описание назначения, принципов и направлений развития SDD Framework.
-- [Задачи разработки](tasks/) — требования, проверки, решения и история отдельных задач SDD_team.
-- [История проекта](project-history/CHANGELOG.md) — краткая история изменений SDD_team.
+- [Current state and next step](CURRENT-STATE.md) — entry point for resuming work after a break.
+- [Specification and requirement registry](specification-registry.yaml) — navigation links between specifications, requirements, and tasks.
+- [Product vision](specifications/product-vision.md) — draft description of the SDD Framework purpose, principles, and direction.
+- [Development tasks](tasks/) — requirements, checks, decisions, and history of individual SDD_team tasks.
+- [Project history](project-history/CHANGELOG.md) — concise history of SDD_team changes.
 
-## Использование
+## Usage
 
-Для начала работы над задачей откройте её метаданные и актуальные артефакты в `docs/tasks/`. Текущие требования и решения следует читать из связанных источников, указанных в задаче и реестре. Эта документация не заменяет универсальные инструкции из `.agents/AGENTS.md` и встроенных скиллов.
+To start a task, open its metadata and current artifacts under `docs/tasks/`. Read current requirements and decisions from the linked sources named in the task and registry. For day-to-day work, follow the minimal-context protocol in `docs/CURRENT-STATE.md` and `.agents/AGENTS.md`: read only what the current stage needs. This documentation does not replace universal instructions from `.agents/AGENTS.md` and the bundled skills.

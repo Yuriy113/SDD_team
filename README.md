@@ -158,6 +158,14 @@ For role work, an agent reads `00-task.yaml`, builds and verifies a context mani
 
 Passing role packages into live OpenCode sessions is not yet wired into the plugin; that runtime adapter is a separate follow-up task planned to keep compatibility with OpenCode V1 and V2.
 
+### Context efficiency and language policy
+
+Every new session follows the minimal-context protocol injected from `.agents/AGENTS.md`: start from `docs/CURRENT-STATE.md` or the active `00-task.yaml`, read only the files and sections needed for the current stage, use grep/offset/limit for large files, delegate broad exploration to a subagent, avoid loading full historical artifacts, keep web fetches targeted, and do not reload an already loaded skill.
+
+Service artifacts are written in English: skills, bootstrap, code, comments, tests, `README.md`, registry, current state, project history, task metadata, changelogs, and review/QA/approval records. Human-facing artifacts such as `01-spec.md` are written in Russian only on explicit human request.
+
+After changing `.agents/AGENTS.md` or the plugin bootstrap, restart OpenCode (or run `opencode service restart` for V2) so new sessions receive the updated injected instructions.
+
 ## Repository layout
 
 - `package.json`, `index.js`, `.opencode/plugins/sdd.js` — OpenCode plugin entrypoint (V1 + V2 compatible), registers skills and injects bootstrap from `.agents/AGENTS.md`.

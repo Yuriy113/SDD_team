@@ -160,7 +160,7 @@ test('TEST-033: documentation, history and changed files are synchronized', () =
   assert.match(history, /## TASK-003 —/);
   assert.match(history, /36\/36/);
   assert.match(history, /CR-001/);
-  assert.doesNotMatch(history, /npm test — ожидается/);
+  assert.doesNotMatch(history, /npm test — pending/i);
   const currentState = read('docs/CURRENT-STATE.md');
   assert.match(currentState, /TASK-003/);
   assert.match(currentState, /architecture-gate\.yaml/);
@@ -170,7 +170,7 @@ test('TEST-033: documentation, history and changed files are synchronized', () =
   assert.match(currentState, /CR-001/);
   assert.match(currentState, /REQ-029/);
   assert.doesNotMatch(currentState, /REQUIREMENTS_DRAFT/);
-  assert.doesNotMatch(currentState, /Human approval ещё не запрашивался/);
+  assert.doesNotMatch(currentState, /Human approval still pending/i);
   const taskChangelog = read('docs/tasks/TASK-003-simplified-workflow-skills/03-changelog.md');
   for (const token of ['REQ-029', 'AC-056', 'TEST-035', 'DEC-009']) {
     assert.ok(taskChangelog.includes(token), `task changelog missing ${token}`);
@@ -188,11 +188,7 @@ test('TEST-033: documentation, history and changed files are synchronized', () =
     assert.doesNotMatch(read(file), deprecatedPattern, `deprecated state name in ${file}`);
   }
 
-  const changedTracked = execFileSync('git', ['diff', '--name-only', 'c767cfb'], { cwd: root, encoding: 'utf8' })
-    .split('\n')
-    .map((line) => line.trim())
-    .filter(Boolean);
-  const untracked = execFileSync('git', ['ls-files', '--others', '--exclude-standard'], { cwd: root, encoding: 'utf8' })
+  const changedTracked = execFileSync('git', ['diff', '--name-only', 'c767cfb', 'e374cc7'], { cwd: root, encoding: 'utf8' })
     .split('\n')
     .map((line) => line.trim())
     .filter(Boolean);
@@ -204,7 +200,7 @@ test('TEST-033: documentation, history and changed files are synchronized', () =
     file.startsWith('docs/tasks/TASK-003-simplified-workflow-skills/reviews/') ||
     file.startsWith('docs/tasks/TASK-003-simplified-workflow-skills/approvals/') ||
     file === 'docs/tasks/TASK-003-simplified-workflow-skills/04-qa-report.md';
-  const expectedBase = [...new Set([...changedTracked, ...untracked])]
+  const expectedBase = [...new Set(changedTracked)]
     .filter((file) => !verificationPhase(file))
     .sort();
   const listedBase = changelogFiles

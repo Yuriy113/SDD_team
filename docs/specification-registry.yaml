@@ -7,7 +7,7 @@ specifications:
     status: draft
 requirements:
   - id: REQ-001
-    title: Собственная разработка по SDD
+    title: Native SDD development of SDD_team
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -15,7 +15,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-002
-    title: Разделение внутренних и универсальных инструкций
+    title: Separation of internal and universal instructions
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -23,7 +23,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-003
-    title: Переносимые идентификаторы встроенных скиллов
+    title: Portable identifiers of built-in skills
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -31,7 +31,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-004
-    title: Валидный frontmatter скиллов
+    title: Valid skill frontmatter
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -39,7 +39,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-005
-    title: Надёжная регистрация и активация в OpenCode
+    title: Reliable registration and activation in OpenCode
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -47,7 +47,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-006
-    title: Автоматическое предотвращение регрессий
+    title: Automatic regression prevention
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -55,7 +55,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-007
-    title: Актуальная документация и история TASK-001
+    title: Current documentation and history for TASK-001
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -63,7 +63,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-008
-    title: Обязательная активация обнаруженного SDD
+    title: Mandatory activation of detected SDD
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -71,7 +71,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-009
-    title: Минимальный SDD-контекст дочернего агента
+    title: Minimal SDD context for a child agent
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -79,7 +79,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-010
-    title: Проектные роли SDD_team
+    title: SDD_team project roles
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -87,7 +87,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-011
-    title: Начальный реестр спецификаций
+    title: Initial specification registry
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -95,7 +95,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-012
-    title: Навигация по внутренней документации
+    title: Navigation of internal documentation
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -103,7 +103,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-013
-    title: Интерактивное согласование решений
+    title: Interactive decision approval
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -111,7 +111,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-014
-    title: Корректная обработка конфликтов skill ID
+    title: Correct handling of skill ID conflicts
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -119,7 +119,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-015
-    title: Отсутствие legacy-псевдонимов
+    title: Absence of legacy aliases
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -127,7 +127,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-016
-    title: Воспроизводимый risk-based review
+    title: Reproducible risk-based review
     status: draft
     specs: [docs/tasks/TASK-001-bootstrap-skill-compatibility/01-spec.md]
     tasks: [TASK-001]
@@ -135,7 +135,7 @@ requirements:
     tests: []
     evidence: []
   - id: REQ-017
-    title: Канонический индекс задачи
+    title: Canonical task index
     status: accepted
     specs: [docs/tasks/TASK-002-context-index/01-spec.md]
     tasks: [TASK-002]
@@ -143,7 +143,7 @@ requirements:
     tests: [TEST-017]
     evidence: [test/task-index.test.js, src/context/task-index.js]
   - id: REQ-018
-    title: Выбор контекста по роли и этапу
+    title: Context selection by role and stage
     status: accepted
     specs: [docs/tasks/TASK-002-context-index/01-spec.md]
     tasks: [TASK-002]
@@ -151,7 +151,7 @@ requirements:
     tests: [TEST-019, TEST-022]
     evidence: [src/context/context-selector.js, test/context-selector.test.js]
   - id: REQ-019
-    title: Машинные артефакты по областям
+    title: Machine artifacts by area
     status: accepted
     specs: [docs/tasks/TASK-002-context-index/01-spec.md]
     tasks: [TASK-002]
@@ -159,7 +159,7 @@ requirements:
     tests: [TEST-018, TEST-023]
     evidence: [src/context/artifact-resolver.js, test/artifact-resolver.test.js]
   - id: REQ-020
-    title: Сквозная трассировка
+    title: End-to-end traceability
     status: accepted
     specs: [docs/tasks/TASK-002-context-index/01-spec.md]
     tasks: [TASK-002]
@@ -167,7 +167,7 @@ requirements:
     tests: [TEST-018]
     evidence: [src/context/artifact-resolver.js, test/artifact-resolver.test.js]
   - id: REQ-021
-    title: Исключение нерелевантного контекста
+    title: Exclusion of irrelevant context
     status: accepted
     specs: [docs/tasks/TASK-002-context-index/01-spec.md]
     tasks: [TASK-002]
@@ -175,7 +175,7 @@ requirements:
     tests: [TEST-019, TEST-021]
     evidence: [src/context/context-selector.js, src/context/context-manifest.js, test/context-manifest.test.js]
   - id: REQ-022
-    title: Воспроизводимость выбора
+    title: Reproducibility of selection
     status: accepted
     specs: [docs/tasks/TASK-002-context-index/01-spec.md]
     tasks: [TASK-002]
@@ -183,7 +183,7 @@ requirements:
     tests: [TEST-020, TEST-024]
     evidence: [src/context/context-manifest.js, test/context-manifest.test.js]
   - id: REQ-023
-    title: Упрощённый цикл review и утверждения
+    title: Simplified review and approval cycle
     status: accepted
     specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
     tasks: [TASK-003]
@@ -191,7 +191,7 @@ requirements:
     tests: [TEST-025, TEST-026]
     evidence: [.agents/skills/spec-driven-development/SKILL.md, test/workflow-docs.test.js]
   - id: REQ-024
-    title: Контекстно-минимальная передача артефактов в workflow
+    title: Context-minimal artifact delivery in the workflow
     status: accepted
     specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
     tasks: [TASK-003]
@@ -199,7 +199,7 @@ requirements:
     tests: [TEST-027, TEST-028]
     evidence: [.agents/skills/spec-driven-development/SKILL.md, test/workflow-docs.test.js, test/workflow-fixture.test.js]
   - id: REQ-025
-    title: Единые имена состояний задачи
+    title: Unified task state names
     status: accepted
     specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
     tasks: [TASK-003]
@@ -207,7 +207,7 @@ requirements:
     tests: [TEST-029]
     evidence: [.agents/skills/spec-driven-development/SKILL.md, .agents/skills/spec-driven-development/references/artifacts.md, test/workflow-docs.test.js]
   - id: REQ-026
-    title: Сквозной fixture и автопроверка упрощённого сценария
+    title: End-to-end fixture and automated simplified-scenario check
     status: accepted
     specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
     tasks: [TASK-003]
@@ -215,7 +215,7 @@ requirements:
     tests: [TEST-030, TEST-031]
     evidence: [test/helpers/workflow-fixture.js, test/workflow-fixture.test.js]
   - id: REQ-027
-    title: Расширяемость ролей и скиллов сохраняется
+    title: Role and skill extensibility is preserved
     status: accepted
     specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
     tasks: [TASK-003]
@@ -223,7 +223,7 @@ requirements:
     tests: [TEST-032]
     evidence: [README.md, test/extensibility.test.js]
   - id: REQ-028
-    title: Актуальная документация и история
+    title: Current documentation and history
     status: accepted
     specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
     tasks: [TASK-003]
@@ -231,10 +231,34 @@ requirements:
     tests: [TEST-033, TEST-034]
     evidence: [README.md, docs/specification-registry.yaml, docs/project-history/CHANGELOG.md, test/workflow-docs.test.js]
   - id: REQ-029
-    title: Валидные идентификаторы скиллов
+    title: Valid skill identifiers
     status: accepted
     specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
     tasks: [TASK-003]
     contracts: [docs/tasks/TASK-003-simplified-workflow-skills/02-contract.md]
     tests: [TEST-035]
     evidence: [test/skill-frontmatter.test.js, test/helpers/skill-frontmatter.js, README.md, .agents/skills]
+  - id: REQ-030
+    title: Explicit context-efficiency protocol for new sessions
+    status: accepted
+    specs: [docs/tasks/TASK-004-context-efficiency-language-policy/01-spec.md]
+    tasks: [TASK-004]
+    contracts: []
+    tests: [TEST-036]
+    evidence: [.agents/AGENTS.md, docs/CURRENT-STATE.md, .agents/skills/spec-driven-development/SKILL.md, README.md, test/policy-docs.test.js]
+  - id: REQ-031
+    title: English service artifacts and Russian human artifacts on request
+    status: accepted
+    specs: [docs/tasks/TASK-004-context-efficiency-language-policy/01-spec.md]
+    tasks: [TASK-004]
+    contracts: []
+    tests: [TEST-036]
+    evidence: [docs/CURRENT-STATE.md, docs/README.md, docs/specification-registry.yaml, docs/project-history/CHANGELOG.md, test/policy-docs.test.js]
+  - id: REQ-032
+    title: Historical file-list test isolation
+    status: accepted
+    specs: [docs/tasks/TASK-004-context-efficiency-language-policy/01-spec.md]
+    tasks: [TASK-004]
+    contracts: []
+    tests: [TEST-033]
+    evidence: [test/workflow-docs.test.js]

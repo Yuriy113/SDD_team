@@ -1,0 +1,41 @@
+spec_sha256: 8145f3fac76f22abe5c7d898fa756796937e1526af564bee8fa15cb64484e626
+inputs:
+  - path: docs/tasks/TASK-005-portable-role-context-delivery/01-spec.md
+    sha256: 8145f3fac76f22abe5c7d898fa756796937e1526af564bee8fa15cb64484e626
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+    criteria: [AC-061, AC-062, AC-063, AC-064, AC-065, AC-066, AC-067, AC-068, AC-069, AC-070, AC-071, AC-072, AC-073]
+    constraints: []
+  - path: docs/tasks/TASK-005-portable-role-context-delivery/00-task.yaml
+    sha256: b4cfe8ff652eb2cd453dc29e28c53be09fa045820bc24400e01ff473f161e239
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+    criteria: []
+    constraints: []
+referenced_rules:
+  - path: .agents/skills/spec-driven-development/SKILL.md
+    sha256: c0b16b4f9aadd4107fc3e094b1e0604a0c386e281d2e2c62d02b807ed5ce1ec1
+  - path: .agents/skills/spec-driven-development/references/artifacts.md
+    sha256: 70c1f4f5d2001aa6732354af734bc555458409b4260e7ca39a5ce8155228b928
+  - path: .agents/skills/quality-gates/SKILL.md
+    sha256: bbc93fbfe68e26778f872289697b99dcfaafb3ddd91510c578670c408c5608e1
+delta_sections:
+  - section: Deliverable Contract Summary
+    requirements: [REQ-033, REQ-034, REQ-035]
+    criteria: [AC-061, AC-062, AC-063, AC-064, AC-065, AC-066]
+    sha256: new section in v0.2
+  - section: Requirements (REQ-033–REQ-038)
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+    criteria: [AC-061, AC-062, AC-063, AC-064, AC-065, AC-066, AC-067, AC-068, AC-069, AC-070, AC-071, AC-072, AC-073]
+    sha256: changed sections in v0.2
+  - section: Non-Functional Requirements
+    requirements: [REQ-033, REQ-037]
+    criteria: [AC-069]
+    sha256: changed section in v0.2
+  - section: Edge Cases
+    requirements: [REQ-034, REQ-035]
+    criteria: [AC-063, AC-064, AC-066]
+    sha256: changed section in v0.2
+  - section: Open Questions
+    requirements: [REQ-035, REQ-036]
+    criteria: [AC-065, AC-066, AC-067, AC-068]
+    sha256: changed section in v0.2
+reuse: []

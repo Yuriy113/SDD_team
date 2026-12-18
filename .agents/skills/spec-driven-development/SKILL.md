@@ -167,6 +167,8 @@ If implementation reveals that requirements or contracts must change:
 ## Working Model
 
 - You may act as multiple roles across stages, but preserve independence where required: perform requirements review, plan verification and code review in separate fresh contexts/subagents (or separate explicit passes with no shared mutable context), and write independent review files before merging. Select review roles by affected areas and risk, and record the selection in the review-scope artifact. Pass each reviewer only the relevant context and changed sections. Automated structural checks precede expert review.
+- Keep the working context minimal even before manifest usage: start from the current-state entry point or active `00-task.yaml`, read only sections needed for the current stage, use grep/offset/limit, delegate broad exploration to a subagent, avoid loading full historical specs/changelogs/tests, use targeted web fetches, and do not reload an already loaded skill.
+- Write service artifacts in English; keep human-facing artifacts such as `01-spec.md` in Russian only when explicitly requested by the human.
 - Ask the human at approval gates and for substantial contract changes.
 - Keep artifacts concise and useful; adapt depth to task level without dropping mandatory quality checks.
 - Templates and artifact formats: read `references/artifacts.md` in this skill directory.

@@ -1,0 +1,53 @@
+id: TASK-004
+schema_version: 1
+title: Context Efficiency and Language Policy
+level: small
+state: DONE
+owner: product-owner
+autonomy: supervised
+requirements: [REQ-030, REQ-031, REQ-032]
+created: 2026-12-18
+updated: 2026-12-18
+specification_version: '1.0'
+framework_baseline: 027597b
+artifacts:
+  - id: ART-004-SPEC
+    kind: requirements
+    artifact_schema_version: 1
+    path_type: file
+    path: 01-spec.md
+    status: current
+    version: '1.0'
+    requirements: [REQ-030, REQ-031, REQ-032]
+  - id: ART-004-CHANGELOG
+    kind: changelog
+    artifact_schema_version: 1
+    path_type: file
+    path: 03-changelog.md
+    status: current
+    version: '1'
+    requirements: [REQ-030, REQ-031, REQ-032]
+  - id: ART-004-FINAL-APPROVAL
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/final-approval.yaml
+    status: approved
+    version: '1'
+    requirements: [REQ-030, REQ-031, REQ-032]
+traceability:
+  requirements:
+    - id: REQ-030
+      acceptance_criteria: [AC-058]
+      artifacts: [ART-004-SPEC, ART-004-FINAL-APPROVAL]
+    - id: REQ-031
+      acceptance_criteria: [AC-059]
+      artifacts: [ART-004-SPEC, ART-004-FINAL-APPROVAL]
+    - id: REQ-032
+      acceptance_criteria: [AC-060]
+      artifacts: [ART-004-SPEC, ART-004-FINAL-APPROVAL]
+final_approval:
+  status: approved
+  approved_by: human
+  approved_at: 2026-12-18T07:31:57Z
+  record: approvals/final-approval.yaml
