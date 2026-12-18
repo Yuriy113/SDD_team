@@ -1,6 +1,6 @@
 # SDD Skill Pack
 
-A skill-only Spec-Driven Development framework with an optional OpenCode plugin. No CLI, no runtime dependencies.
+A Spec-Driven Development skill pack with an optional OpenCode plugin and a context index library. No CLI. The context library uses the `yaml` package to read task indexes.
 
 ## Install in a project
 
@@ -118,6 +118,29 @@ Steps to add a new role, using a `Designer` role as an example:
 For project-local roles or skills without changing the framework, place skills in `<project>/.agents/skills/` and describe the role and activation rules in the project's `AGENTS.md`. The framework's entry skill only knows its built-in role mapping unless project instructions extend it.
 
 ## Use
+
+### Build a role context manifest
+
+Run `npm install` in the framework directory before using the context library. It reads `00-task.yaml`, follows declared IDs, and hashes only selected files. For example:
+
+```js
+import fs from 'node:fs';
+import { parse } from 'yaml';
+import { loadTaskIndex, resolveArtifacts } from './src/context/artifact-resolver.js';
+import { buildContextManifest, writeContextManifest } from './src/context/context-manifest.js';
+
+const taskDirectory = 'docs/tasks/TASK-002-context-index';
+const index = loadTaskIndex(taskDirectory);
+const policy = parse(fs.readFileSync('examples/context-policy.yaml', 'utf8'));
+const artifacts = resolveArtifacts(index, ['REQ-017']);
+const manifest = buildContextManifest({
+  index, role: 'architect', stage: 'ARCHITECTURE',
+  selectors: { ids: ['REQ-017'] }, policy, taskDirectory,
+});
+writeContextManifest('context-manifest.json', manifest);
+```
+
+`artifacts` contains file references, not file contents. The saved JSON is also valid YAML. A manifest can be checked later with `verifyContextManifest` for `current`, `stale`, or `blocked` status.
 
 Ask OpenCode to use the entry skill, for example:
 
