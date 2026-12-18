@@ -1,0 +1,29 @@
+task: TASK-005
+spec_version: '0.1'
+spec_sha256: bb37bd982b0de943a7f0f56b50e744dcb8133f7243f2440dcc153a43ded9a0db
+decision_owner: product-owner
+areas:
+  - id: role-context-requirements
+    trigger: new portable role-context delivery, scope boundaries and diagnostics defined
+    selected_roles: [system-analyst]
+    status: covered
+    rationale: Check completeness, consistency and verifiability of REQ-033–REQ-038 and AC-061–AC-072.
+  - id: runtime-adapter-feasibility
+    trigger: portable Node core, OpenCode V1/V2 tool adapter and cross-platform scope introduced
+    selected_roles: [architect]
+    status: covered
+    rationale: Check feasibility of CLI/tool contract, V1/V2 compatibility, graceful degradation and reuse of the TASK-002 library.
+  - id: verification
+    trigger: automated tests for core, adapter mocks, docs guard and failure modes required
+    selected_roles: [qa]
+    status: covered
+    rationale: Check testability, negative scenarios, determinism, no-write evidence and acceptance coverage.
+excluded_roles:
+  - role: backend-reviewer
+    rationale: No backend service or persistent data layer changes; the plugin/tool adapter is covered by architecture and requirements review.
+  - role: frontend-reviewer
+    rationale: No frontend or UI changes.
+  - role: security-reviewer
+    rationale: No new authentication, authorization or secrets boundary; path containment is existing TASK-002 behavior covered by architect and QA checks.
+delta_sections: []
+reused_reports: []

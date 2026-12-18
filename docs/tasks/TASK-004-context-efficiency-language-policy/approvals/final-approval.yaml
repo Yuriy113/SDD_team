@@ -1,0 +1,14 @@
+task_id: TASK-004
+gate: final_approval
+decision: approved
+approved_by: human
+approved_at: 2026-12-18T07:31:57Z
+resulting_state: DONE
+locked_artifacts:
+  - path: 01-spec.md
+    version: '1.0'
+    sha256: bd2de45e68f8d46e41f9d1add282edd12b88ad8212df900ba6e18353f84c91b3
+  - path: 03-changelog.md
+    version: '1'
+    sha256: 1231723344aed2d12ab3c38ce9d6b1a336e3de7d1de7ec103d7f5512c7971358
+note: Human approved final result in session; npm test 37/37; TEST-036 policy guard passed; TASK-003 historical test isolation verified.

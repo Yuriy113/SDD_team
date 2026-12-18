@@ -1,0 +1,27 @@
+task: TASK-005
+stage: PLAN_REVIEW
+spec_version: '0.2'
+spec_sha256: 8145f3fac76f22abe5c7d898fa756796937e1526af564bee8fa15cb64484e626
+contract_version: '0.2'
+contract_sha256: b319288e6545d1fdf5c32bcbc465030a9eebc11aa1e2904905360172321b136b
+decision_owner: product-owner
+areas:
+  - id: architecture-contract-feasibility
+    trigger: new portable core, OpenCode V1/V2 adapter, dependency policy and path/diagnostic contracts
+    selected_roles: [architect]
+    status: covered
+    rationale: Adversarial check of architecture, contracts, API surfaces, V1/V2 compatibility, dependency/loadability policy and consistency with TASK-002 library.
+  - id: verification-and-traceability
+    trigger: TEST-037–TEST-043 plan, acceptance criteria coverage and docs/history sync checks
+    selected_roles: [qa]
+    status: covered
+    rationale: Check testability, negative/boundary coverage, AC↔TEST mapping, deterministic and no-write assertions, and verifiable docs/history checks.
+excluded_roles:
+  - role: backend-reviewer
+    rationale: No backend service/persistent data layer changes; code-level implementation review happens at CODE_REVIEW.
+  - role: frontend-reviewer
+    rationale: No frontend or UI changes.
+  - role: security-reviewer
+    rationale: No new auth/secrets boundary; containment is existing TASK-002 behavior plus explicit path tests covered by architect/QA plan checks.
+delta_sections: []
+reused_reports: []

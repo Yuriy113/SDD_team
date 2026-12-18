@@ -1,0 +1,27 @@
+spec_sha256: 8145f3fac76f22abe5c7d898fa756796937e1526af564bee8fa15cb64484e626
+contract_sha256: b319288e6545d1fdf5c32bcbc465030a9eebc11aa1e2904905360172321b136b
+inputs:
+  - path: docs/tasks/TASK-005-portable-role-context-delivery/01-spec.md
+    sha256: 8145f3fac76f22abe5c7d898fa756796937e1526af564bee8fa15cb64484e626
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+    criteria: [AC-061, AC-062, AC-063, AC-064, AC-065, AC-066, AC-067, AC-068, AC-069, AC-070, AC-071, AC-072, AC-073]
+    constraints: []
+  - path: docs/tasks/TASK-005-portable-role-context-delivery/02-contract.md
+    sha256: b319288e6545d1fdf5c32bcbc465030a9eebc11aa1e2904905360172321b136b
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+    criteria: [AC-061, AC-062, AC-063, AC-064, AC-065, AC-066, AC-067, AC-068, AC-069, AC-070, AC-071, AC-072, AC-073]
+    constraints: []
+  - path: docs/tasks/TASK-005-portable-role-context-delivery/00-task.yaml
+    sha256: 792865bdee421f8400a18ab9f8feb348fa1dd12989a68cd40ba78fc56c9966a9
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+    criteria: [AC-061, AC-062, AC-063, AC-064, AC-065, AC-066, AC-067, AC-068, AC-069, AC-070, AC-071, AC-072, AC-073]
+    constraints: []
+referenced_rules:
+  - path: .agents/skills/spec-driven-development/SKILL.md
+    sha256: c0b16b4f9aadd4107fc3e094b1e0604a0c386e281d2e2c62d02b807ed5ce1ec1
+  - path: .agents/skills/spec-driven-development/references/artifacts.md
+    sha256: 70c1f4f5d2001aa6732354af734bc555458409b4260e7ca39a5ce8155228b928
+  - path: .agents/skills/quality-gates/SKILL.md
+    sha256: bbc93fbfe68e26778f872289697b99dcfaafb3ddd91510c578670c408c5608e1
+delta_sections: []
+reuse: []

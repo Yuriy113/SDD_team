@@ -10,5 +10,25 @@ For any feature, bugfix, refactor, or behavior change in this project, use Spec-
 6. For role work, read only the task index `00-task.yaml`, the role/stage manifest with status `current`, and its selected artifact paths; do not pass the full conversation or unrelated artifacts.
 7. Record every codebase change in the task changelog and in `docs/project-history/CHANGELOG.md`.
 8. Keep docs under `docs/tasks/TASK-###-slug/` using the templates in the `spec-driven-development` skill (`references/artifacts.md`).
+9. Keep context minimal in every session: start from the current-state entry point or active task index and read only what the current stage needs.
+10. Write service artifacts in English; human-facing artifacts such as the specification (`01-spec.md`) are written in Russian only on explicit human request.
+
+<!-- sdd:context-efficiency -->
+Context efficiency for every new session:
+- start-from-current-state: read `docs/CURRENT-STATE.md` or the active `00-task.yaml` first, not historical artifacts.
+- read-targeted: read only the files and sections required for the current stage; use grep, offset, and limit for large files.
+- explore-subagent: delegate broad codebase or documentation exploration to a subagent and use its concise summary instead of loading raw files.
+- no-full-history: do not load full historical specs, contracts, changelogs, reviews, tests, or logs unless the current stage requires them.
+- targeted-webfetch: fetch external documentation only when needed, preferably a targeted section or via a subagent.
+- no-skill-reload: do not reload a skill that is already loaded in the session.
+- role-package-only: for role work read only the task index, the `current` manifest, and its `include.paths`.
+<!-- /sdd:context-efficiency -->
+
+<!-- sdd:language-policy -->
+Language policy:
+- service-artifacts-english: all agent-facing and service files (skills, bootstrap, code, comments, tests, README, registry, current state, project history, task metadata, changelogs, review/QA/approval records) are written in English.
+- human-artifacts-russian-on-request: human-facing artifacts such as the specification (`01-spec.md`) are written in Russian only on explicit human request; otherwise use English.
+- translate-living-service-docs: existing Russian living service documentation is translated to English; historical approved artifacts with locked hashes remain unchanged unless a change request explicitly updates approvals.
+<!-- /sdd:language-policy -->
 
 If `.agents/skills/` is referenced externally instead of copied, the `spec-driven-development` skill is the entry point for the full workflow.

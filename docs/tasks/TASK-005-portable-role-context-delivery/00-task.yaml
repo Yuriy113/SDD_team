@@ -1,0 +1,96 @@
+id: TASK-005
+schema_version: 1
+title: Portable Role Context Delivery
+level: large
+state: IMPLEMENTATION
+owner: product-owner
+autonomy: supervised
+requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+created: 2026-12-18
+updated: 2026-12-18
+specification_version: '0.2'
+framework_baseline: 027597b
+artifacts:
+  - id: ART-005-SPEC
+    kind: requirements
+    artifact_schema_version: 1
+    path_type: file
+    path: 01-spec.md
+    status: approved
+    version: '0.2'
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+  - id: ART-005-CONTRACT
+    kind: architecture
+    artifact_schema_version: 1
+    path_type: file
+    path: 02-contract.md
+    status: approved
+    version: '0.2'
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+  - id: ART-005-REQUIREMENTS-APPROVAL
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/requirements-gate.yaml
+    status: approved
+    version: '1'
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+  - id: ART-005-ARCHITECTURE-APPROVAL
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/architecture-gate.yaml
+    status: approved
+    version: '1'
+    requirements: [REQ-033, REQ-034, REQ-035, REQ-036, REQ-037, REQ-038]
+traceability:
+  requirements:
+    - id: REQ-033
+      acceptance_criteria: [AC-061, AC-062]
+      artifacts: [ART-005-SPEC]
+    - id: REQ-034
+      acceptance_criteria: [AC-063, AC-064]
+      artifacts: [ART-005-SPEC]
+    - id: REQ-035
+      acceptance_criteria: [AC-065, AC-066]
+      artifacts: [ART-005-SPEC]
+    - id: REQ-036
+      acceptance_criteria: [AC-067, AC-068]
+      artifacts: [ART-005-SPEC]
+    - id: REQ-037
+      acceptance_criteria: [AC-069, AC-070, AC-071]
+      artifacts: [ART-005-SPEC]
+    - id: REQ-038
+      acceptance_criteria: [AC-072, AC-073]
+      artifacts: [ART-005-SPEC]
+
+requirements_gate:
+  status: approved
+  approved_by: human
+  approved_at: 2026-12-18T08:16:58Z
+  scope: requirements_refinement_to_architecture
+  implementation_authorized: false
+  locked_artifacts:
+    - path: 01-spec.md
+      version: '0.2'
+      sha256: 8145f3fac76f22abe5c7d898fa756796937e1526af564bee8fa15cb64484e626
+
+architecture_gate:
+  status: approved
+  approved_by: human
+  approved_at: 2026-12-18T08:23:43Z
+  scope: architecture_and_implementation_plan
+  implementation_authorized: true
+  locked_artifacts:
+    - path: 01-spec.md
+      version: '0.2'
+      sha256: 8145f3fac76f22abe5c7d898fa756796937e1526af564bee8fa15cb64484e626
+    - path: 02-contract.md
+      version: '0.2'
+      sha256: b319288e6545d1fdf5c32bcbc465030a9eebc11aa1e2904905360172321b136b
+    - path: reviews/PLAN-VERIFICATION-ARCHITECT-RECHECK.md
+      version: '1'
+      sha256: 16df46c65b767fe914bafa1f7a07c85b75de50b5dcc73e96508c9a3cd4f36398
+    - path: reviews/PLAN-VERIFICATION-QA-RECHECK.md
+      version: '1'
+      sha256: ea988b3bd011610ac677509e8fbac7a65796e14cb16b79bb0804510e1be056a4

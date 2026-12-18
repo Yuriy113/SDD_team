@@ -1,0 +1,12 @@
+task_id: TASK-005
+gate: requirements_refinement
+decision: approved
+approved_by: human
+approved_at: 2026-12-18T08:16:58Z
+resulting_state: ARCHITECTURE
+implementation_authorized: false
+locked_artifacts:
+  - path: 01-spec.md
+    version: '0.2'
+    sha256: 8145f3fac76f22abe5c7d898fa756796937e1526af564bee8fa15cb64484e626
+note: Human approved requirements v0.2 after cross-functional review resolution and recheck; architecture work is authorized, implementation is not yet authorized.
