@@ -1,0 +1,29 @@
+task: TASK-003
+spec_version: '0.1'
+spec_sha256: 36a84a001eb40ed0714520d2131cbfb1dc709e608cdf0da6ac52ced9a41a059a
+decision_owner: product-owner
+areas:
+  - id: workflow-requirements
+    trigger: requirements and simplified review cycle changed
+    selected_roles: [system-analyst]
+    status: covered
+    rationale: Проверка полноты, непротиворечивости и проверяемости требований упрощённого workflow.
+  - id: workflow-contract-impact
+    trigger: workflow, state names and fixture artifacts changed
+    selected_roles: [architect]
+    status: covered
+    rationale: Оценка совместимости имён состояний с валидатором, реализуемости fixture и границ с OpenCode-интеграцией.
+  - id: verification
+    trigger: automated fixture checks and acceptance criteria added
+    selected_roles: [qa]
+    status: covered
+    rationale: Проверка тестопригодности AC, негативных сценариев и воспроизводимости автопроверки.
+excluded_roles:
+  - role: backend-reviewer
+    rationale: Код приложения и библиотека контекста не изменяются.
+  - role: frontend-reviewer
+    rationale: Frontend и UI отсутствуют.
+  - role: security-reviewer
+    rationale: Нет изменений безопасности, секретов или внешних контрактов.
+delta_sections: []
+reused_reports: []

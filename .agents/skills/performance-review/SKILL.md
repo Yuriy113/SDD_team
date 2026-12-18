@@ -1,5 +1,5 @@
 ---
-name: Performance Review
+name: performance-review
 description: Review backend changes for performance and scalability risks
 ---
 

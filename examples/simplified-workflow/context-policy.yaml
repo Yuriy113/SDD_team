@@ -1,0 +1,19 @@
+schema_version: 1
+policy_id: simplified-workflow-fixture/v1
+rules:
+  - role: system-analyst
+    stage: REQUIREMENTS_REVIEW
+    allow_kinds: [requirements, constraints, decisions]
+    deny_kinds: [review-resolution, approval, implementation, qa-report]
+  - role: architect
+    stage: ARCHITECTURE
+    allow_kinds: [requirements, constraints, decisions, review-resolution]
+    deny_kinds: [implementation, tests, qa-report, approval]
+  - role: developer
+    stage: IMPLEMENTATION
+    allow_kinds: [requirements, contracts, decisions]
+    deny_kinds: [review-resolution, approval, qa-report]
+  - role: qa
+    stage: QA
+    allow_kinds: [requirements, contracts, implementation, plan-verification]
+    deny_kinds: [approval, review-resolution]

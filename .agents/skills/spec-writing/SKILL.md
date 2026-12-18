@@ -1,5 +1,5 @@
 ---
-name: Spec Writing
+name: spec-writing
 description: Write clear, structured, testable specifications with traceable requirements
 ---
 

@@ -1,0 +1,41 @@
+spec_sha256: 2bcabda2c5c7c68d39617f09ac0ab90b7fb6480d8b8843b28480ffa94171e548
+inputs:
+  - path: docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md
+    sha256: 2bcabda2c5c7c68d39617f09ac0ab90b7fb6480d8b8843b28480ffa94171e548
+    requirements: [REQ-023, REQ-024, REQ-025, REQ-026, REQ-027, REQ-028, REQ-029]
+    criteria: [AC-046, AC-047, AC-048, AC-049, AC-050, AC-051, AC-052, AC-053, AC-054, AC-055, AC-056, AC-057]
+    constraints: [NFR-009, NFR-010, NFR-011]
+  - path: docs/tasks/TASK-003-simplified-workflow-skills/02-contract.md
+    sha256: f72db87b66e21f446cb83cb83b047c35259e0764a664d6b0c5144eaddccaf855
+    requirements: [REQ-023, REQ-024, REQ-025, REQ-026, REQ-027, REQ-028, REQ-029]
+    criteria: [AC-046, AC-047, AC-048, AC-049, AC-050, AC-051, AC-052, AC-053, AC-054, AC-055, AC-056, AC-057]
+    constraints: [NFR-009, NFR-010, NFR-011]
+referenced_rules:
+  - path: .agents/skills/spec-driven-development/SKILL.md
+    sha256: b1a97b4ea20b3754586776106317b2e87fc08a2fd3f9bfa849e8619d81eb10e5
+  - path: README.md
+    sha256: b1a996596c8b5f1e3e41dccd56da55ccd99998c2681751c3e544642fe4e9c3c7
+delta_sections:
+  - section: Requirements
+    requirements: [REQ-029]
+    criteria: [AC-056, AC-057]
+    sha256: 2bcabda2c5c7c68d39617f09ac0ab90b7fb6480d8b8843b28480ffa94171e548
+  - section: Acceptance Criteria
+    requirements: [REQ-028, REQ-029]
+    criteria: [AC-054, AC-055]
+    sha256: 2bcabda2c5c7c68d39617f09ac0ab90b7fb6480d8b8843b28480ffa94171e548
+  - section: Contracts
+    requirements: [REQ-029]
+    criteria: [AC-056, AC-057]
+    sha256: f72db87b66e21f446cb83cb83b047c35259e0764a664d6b0c5144eaddccaf855
+  - section: Testing Requirements
+    requirements: [REQ-028, REQ-029]
+    criteria: [AC-055, AC-056, AC-057]
+    sha256: f72db87b66e21f446cb83cb83b047c35259e0764a664d6b0c5144eaddccaf855
+reuse:
+  - report: reviews/system-analyst-v0.1.md
+    status: reused
+    reason: Unchanged base requirements outside CR-001 delta.
+  - report: reviews/architect-v0.1.md
+    status: reused
+    reason: Unchanged v0.3 architecture and fixture contract outside CR-001 delta.

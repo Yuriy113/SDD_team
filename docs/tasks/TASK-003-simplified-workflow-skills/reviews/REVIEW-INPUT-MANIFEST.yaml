@@ -1,0 +1,20 @@
+spec_sha256: 36a84a001eb40ed0714520d2131cbfb1dc709e608cdf0da6ac52ced9a41a059a
+inputs:
+  - path: docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md
+    sha256: 36a84a001eb40ed0714520d2131cbfb1dc709e608cdf0da6ac52ced9a41a059a
+    requirements: [REQ-023, REQ-024, REQ-025, REQ-026, REQ-027, REQ-028]
+    criteria: [AC-046, AC-047, AC-048, AC-049, AC-050, AC-051, AC-052, AC-053, AC-054]
+    constraints: [NFR-009, NFR-010, NFR-011]
+  - path: docs/tasks/TASK-003-simplified-workflow-skills/00-task.yaml
+    sha256: 9bc378281d61e099949cbb29dbfb4d7641476b8e4c0aa5edf75d440559398346
+    requirements: [REQ-023, REQ-024, REQ-025, REQ-026, REQ-027, REQ-028]
+    criteria: []
+    constraints: []
+referenced_rules:
+  - path: .agents/skills/spec-driven-development/SKILL.md
+    sha256: 83e6a424a31d1f7b6800dc6721bb47fa2868a9e2ab026991ce5d8f19c68cc753
+  - path: .agents/skills/spec-driven-development/references/artifacts.md
+    sha256: b95e2d6034142fd780713694302bb6d3fb739cb9172d6b068a0da9d6deab2925
+  - path: .agents/skills/quality-gates/SKILL.md
+    sha256: 39416322b8704d09b78ed8914ce596f23ad5f6cb569f23eb9588430197b4b889
+reuse: []

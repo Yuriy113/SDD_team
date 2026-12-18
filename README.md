@@ -62,11 +62,11 @@ Roles and skills are extension points. No plugin code changes are needed: OpenCo
 
 ### Add a skill (example: `ui-ux-design`)
 
-1. Create `.agents/skills/<skill-id>/SKILL.md` with `name` and `description` in frontmatter. For example, `.agents/skills/ui-ux-design/SKILL.md`:
+1. Create `.agents/skills/<skill-id>/SKILL.md` with `name` and `description` in frontmatter. The frontmatter `name` must match the skill folder id and may contain only lowercase letters, numbers, and hyphens (for example `ui-ux-design`); OpenCode rejects other names or names that do not match the folder name. For example, `.agents/skills/ui-ux-design/SKILL.md`:
 
 ```markdown
 ---
-name: UI/UX Design
+name: ui-ux-design
 description: Define user flows, interaction states, layout and visual specifications from approved requirements
 ---
 
@@ -150,6 +150,14 @@ Use spec-driven-development for: add password reset via email
 
 With the plugin installed, the bootstrap instructs the agent to load `spec-driven-development` automatically for feature/bugfix work. The skill classifies the task, runs the required lifecycle (requirements → review → contract → approval → implementation → code review → QA → history sync) and loads the relevant role skills (`requirements-elicitation`, `backend-tdd`, `frontend-code-review`, etc.) as needed.
 
+### Simplified workflow and role context
+
+The entry skill uses a simplified single-pass review cycle: one focused review per review stage, the analyst resolves every finding, then the human approves at the gate; no automatic cyclic full review is launched. The canonical task states and lifecycle are defined in `.agents/skills/spec-driven-development/SKILL.md`.
+
+For role work, an agent reads `00-task.yaml`, builds and verifies a context manifest with the context library, and reads only the selected `include.paths` (not the full conversation or unrelated artifacts). The synthetic example in `examples/simplified-workflow/` demonstrates the workflow, role policy and pinned manifests.
+
+Passing role packages into live OpenCode sessions is not yet wired into the plugin; that runtime adapter is a separate follow-up task planned to keep compatibility with OpenCode V1 and V2.
+
 ## Repository layout
 
 - `package.json`, `index.js`, `.opencode/plugins/sdd.js` — OpenCode plugin entrypoint (V1 + V2 compatible), registers skills and injects bootstrap from `.agents/AGENTS.md`.
@@ -158,3 +166,5 @@ With the plugin installed, the bootstrap instructs the agent to load `spec-drive
 - `.agents/skills/spec-driven-development/references/artifacts.md` — artifact templates and registry/history formats.
 - Role skills: analyst, architect, backend, frontend, QA, backend reviewer, frontend reviewer.
 - Common skills: `spec-writing`, `traceability-management`, `decision-records`, `quality-gates`, `changelog-maintenance`.
+- `examples/simplified-workflow/` — synthetic fixture of the simplified workflow and role context manifests.
+- `test/workflow-docs.test.js`, `test/workflow-fixture.test.js`, `test/extensibility.test.js` — workflow documentation, fixture and extensibility checks.

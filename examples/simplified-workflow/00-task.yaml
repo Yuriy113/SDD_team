@@ -1,0 +1,117 @@
+id: TASK-FX-001
+schema_version: 1
+title: Synthetic Simplified Workflow Example
+level: medium
+state: DONE
+owner: fixture-owner
+autonomy: supervised
+requirements: [REQ-FX-001]
+created: 2026-01-01
+updated: 2026-01-01
+artifacts:
+  - id: ART-FX-SPEC
+    kind: requirements
+    artifact_schema_version: 1
+    path_type: file
+    path: requirements/01-spec.md
+    status: approved
+    version: '1'
+    requirements: [REQ-FX-001]
+  - id: ART-FX-CONSTRAINTS
+    kind: constraints
+    artifact_schema_version: 1
+    path_type: file
+    path: requirements/constraints.md
+    status: approved
+    version: '1'
+    requirements: [REQ-FX-001]
+  - id: ART-FX-DEC
+    kind: decisions
+    artifact_schema_version: 1
+    path_type: file
+    path: architecture/DEC-001.md
+    status: approved
+    version: '1'
+    requirements: [REQ-FX-001]
+  - id: ART-FX-RESOLUTION
+    kind: review-resolution
+    artifact_schema_version: 1
+    path_type: file
+    path: reviews/RESOLUTION.md
+    status: resolved
+    version: '1'
+    requirements: [REQ-FX-001]
+  - id: CONTRACT-FX-001
+    kind: contracts
+    artifact_schema_version: 1
+    path_type: file
+    path: architecture/02-contract.md
+    status: approved
+    version: '1'
+    requirements: [REQ-FX-001]
+  - id: ART-FX-PLAN-VERIFICATION
+    kind: plan-verification
+    artifact_schema_version: 1
+    path_type: file
+    path: reviews/PLAN-VERIFICATION.md
+    status: passed
+    version: '1'
+    requirements: [REQ-FX-001]
+  - id: TEST-FX-001
+    kind: tests
+    artifact_schema_version: 1
+    path_type: file
+    path: tests/TEST-FX-001.md
+    status: passed
+    version: '1'
+    requirements: [REQ-FX-001]
+  - id: ART-FX-IMPLEMENTATION
+    kind: implementation
+    artifact_schema_version: 1
+    path_type: file
+    path: implementation/03-changelog.md
+    status: current
+    version: '1'
+    requirements: [REQ-FX-001]
+  - id: ART-FX-QA-REPORT
+    kind: qa-report
+    artifact_schema_version: 1
+    path_type: file
+    path: qa/04-qa-report.md
+    status: passed
+    version: '1'
+    requirements: [REQ-FX-001]
+  - id: ART-FX-APPROVAL-REQ
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/SAMPLE-REQUIREMENTS-APPROVAL.yaml
+    status: synthetic
+    version: '1'
+    requirements: [REQ-FX-001]
+  - id: ART-FX-APPROVAL-ARCH
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/SAMPLE-ARCHITECTURE-APPROVAL.yaml
+    status: synthetic
+    version: '1'
+    requirements: [REQ-FX-001]
+  - id: ART-FX-APPROVAL-FINAL
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/SAMPLE-FINAL-APPROVAL.yaml
+    status: synthetic
+    version: '1'
+    requirements: [REQ-FX-001]
+traceability:
+  requirements:
+    - id: REQ-FX-001
+      acceptance_criteria: [AC-FX-001]
+      artifacts: [ART-FX-SPEC, CONTRACT-FX-001, TEST-FX-001, ART-FX-QA-REPORT]
+  constraints:
+    - id: NFR-FX-001
+      requirements: [REQ-FX-001]
+      acceptance_criteria: [AC-FX-001]
+      artifacts: [ART-FX-CONSTRAINTS]

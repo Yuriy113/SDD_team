@@ -1,5 +1,5 @@
 ---
-name: Accessibility Review
+name: accessibility-review
 description: Review frontend implementation for accessibility compliance
 ---
 

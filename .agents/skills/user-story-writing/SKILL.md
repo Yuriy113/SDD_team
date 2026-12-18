@@ -1,5 +1,5 @@
 ---
-name: User Story Writing
+name: user-story-writing
 description: Express requirements as user stories with clear value and context
 ---
 

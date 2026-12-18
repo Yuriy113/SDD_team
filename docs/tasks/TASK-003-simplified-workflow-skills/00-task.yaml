@@ -1,0 +1,127 @@
+id: TASK-003
+schema_version: 1
+title: Simplified Workflow Skills and Scenario Fixture
+level: medium
+state: DONE
+owner: product-owner
+autonomy: supervised
+requirements: [REQ-023, REQ-024, REQ-025, REQ-026, REQ-027, REQ-028, REQ-029]
+created: 2026-12-18
+updated: 2026-12-18
+specification_version: '0.5'
+framework_baseline: c767cfb
+artifacts:
+  - id: ART-003-SPEC
+    kind: requirements
+    artifact_schema_version: 1
+    path_type: file
+    path: 01-spec.md
+    status: approved
+    version: '0.5'
+    requirements: [REQ-023, REQ-024, REQ-025, REQ-026, REQ-027, REQ-028, REQ-029]
+  - id: ART-003-CONTRACT
+    kind: architecture
+    artifact_schema_version: 1
+    path_type: file
+    path: 02-contract.md
+    status: approved
+    version: '0.5'
+    requirements: [REQ-023, REQ-024, REQ-025, REQ-026, REQ-027, REQ-028, REQ-029]
+  - id: ART-003-ARCH-APPROVAL
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/architecture-gate.yaml
+    status: approved
+    version: '1'
+    requirements: [REQ-023, REQ-024, REQ-025, REQ-026, REQ-027, REQ-028]
+  - id: ART-003-CR-001-APPROVAL
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/CR-001-approval.yaml
+    status: approved
+    version: '1'
+    requirements: [REQ-029]
+  - id: ART-003-CHANGELOG
+    kind: changelog
+    artifact_schema_version: 1
+    path_type: file
+    path: 03-changelog.md
+    status: current
+    version: '1'
+    requirements: [REQ-023, REQ-024, REQ-025, REQ-026, REQ-027, REQ-028]
+  - id: ART-003-QA-REPORT
+    kind: qa-report
+    artifact_schema_version: 1
+    path_type: file
+    path: 04-qa-report.md
+    status: passed
+    version: '1'
+    requirements: [REQ-023, REQ-024, REQ-025, REQ-026, REQ-027, REQ-028, REQ-029]
+  - id: ART-003-FINAL-APPROVAL
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/final-approval.yaml
+    status: approved
+    version: '1'
+    requirements: [REQ-023, REQ-024, REQ-025, REQ-026, REQ-027, REQ-028, REQ-029]
+traceability:
+  requirements:
+    - id: REQ-023
+      acceptance_criteria: [AC-046, AC-047]
+      artifacts: [ART-003-SPEC, ART-003-CONTRACT]
+    - id: REQ-024
+      acceptance_criteria: [AC-048, AC-049]
+      artifacts: [ART-003-SPEC, ART-003-CONTRACT]
+    - id: REQ-025
+      acceptance_criteria: [AC-050]
+      artifacts: [ART-003-SPEC, ART-003-CONTRACT]
+    - id: REQ-026
+      acceptance_criteria: [AC-051, AC-052]
+      artifacts: [ART-003-SPEC, ART-003-CONTRACT]
+    - id: REQ-027
+      acceptance_criteria: [AC-053]
+      artifacts: [ART-003-SPEC, ART-003-CONTRACT]
+    - id: REQ-028
+      acceptance_criteria: [AC-054, AC-055]
+      artifacts: [ART-003-SPEC, ART-003-CONTRACT]
+    - id: REQ-029
+      acceptance_criteria: [AC-056, AC-057]
+      artifacts: [ART-003-SPEC, ART-003-CONTRACT]
+  constraints:
+    - id: NFR-009
+      requirements: [REQ-023]
+      acceptance_criteria: [AC-046]
+      artifacts: [ART-003-SPEC, ART-003-CONTRACT]
+    - id: NFR-010
+      requirements: [REQ-026]
+      acceptance_criteria: [AC-051]
+      artifacts: [ART-003-SPEC, ART-003-CONTRACT]
+    - id: NFR-011
+      requirements: [REQ-024, REQ-026, REQ-027, REQ-029]
+      acceptance_criteria: [AC-049, AC-052, AC-053, AC-056, AC-057]
+      artifacts: [ART-003-SPEC, ART-003-CONTRACT]
+final_approval:
+  status: approved
+  approved_by: human
+  approved_at: 2026-12-18T07:18:59Z
+  record: approvals/final-approval.yaml
+architecture_gate:
+  status: approved
+  approved_by: human
+  approved_at: 2026-12-18T07:02:51Z
+  scope: requirements_refinement_architecture_and_plan
+  implementation_authorized: true
+  record: approvals/architecture-gate.yaml
+  locked_artifacts:
+    - path: 01-spec.md
+      version: '0.3'
+      sha256: 26d2bed0fb8b6cb9e81c4f89455b8fdedfe66fad234be7e8af1beee3a88cc28f
+    - path: 02-contract.md
+      version: '0.3'
+      sha256: bb07b7b0fcc2cc49bc4b40224440d2df50a2164c75e6081f6faa0b4610e8d477
+    - path: reviews/PLAN-VERIFICATION-RECHECK.md
+      version: '1'
+      sha256: d140ba31a81ca21d4c9579c7c2d9d450c7670ddecfe279c7c7604200f3908d81

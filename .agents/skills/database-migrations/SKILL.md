@@ -1,5 +1,5 @@
 ---
-name: Database Migrations
+name: database-migrations
 description: Implement safe, reversible database migrations per approved data design
 ---
 

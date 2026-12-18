@@ -1,0 +1,69 @@
+{
+  "artifact_hashes": [
+    {
+      "path": "implementation/03-changelog.md",
+      "sha256": "2e3e50a490119fc7334d08f0367621e0b24c3d04fbd2317e704c4cf537962270"
+    },
+    {
+      "path": "reviews/PLAN-VERIFICATION.md",
+      "sha256": "cc01c7c5e88dae089485c0f5dae2d69694903f77f68fff28dadcf7c3f799353f"
+    },
+    {
+      "path": "requirements/01-spec.md",
+      "sha256": "9d07268eab18dc1d85204c12149bcf1dee2f01165dbc74d35a9521a274bbfc58"
+    },
+    {
+      "path": "architecture/02-contract.md",
+      "sha256": "b599c94b18c6c086bffdb6285a9a217e3a67e6df7eca3fe6315af984cceeb46d"
+    }
+  ],
+  "excluded_artifact_ids": [
+    "ART-FX-APPROVAL-ARCH",
+    "ART-FX-APPROVAL-FINAL",
+    "ART-FX-APPROVAL-REQ",
+    "ART-FX-CONSTRAINTS",
+    "ART-FX-DEC",
+    "ART-FX-QA-REPORT",
+    "ART-FX-RESOLUTION",
+    "TEST-FX-001"
+  ],
+  "excluded_context": [
+    "full_conversation",
+    "unrelated_artifacts"
+  ],
+  "include": {
+    "artifact_ids": [
+      "ART-FX-IMPLEMENTATION",
+      "ART-FX-PLAN-VERIFICATION",
+      "ART-FX-SPEC",
+      "CONTRACT-FX-001"
+    ],
+    "paths": [
+      "implementation/03-changelog.md",
+      "reviews/PLAN-VERIFICATION.md",
+      "requirements/01-spec.md",
+      "architecture/02-contract.md"
+    ]
+  },
+  "policy_id": "simplified-workflow-fixture/v1",
+  "role": "qa",
+  "schema_version": 1,
+  "selectors": {
+    "ids": [
+      "REQ-FX-001"
+    ]
+  },
+  "snapshot": {
+    "policy_sha256": "09d8e7e0a71ee691dd6d7ce897283c1162882516b30be8f43934bf09508f2e38",
+    "rules": [
+      {
+        "path": "rules/qa.md",
+        "sha256": "8fe785a85cb1393974af290e66101fb93ef8ab86769c987d594a110f4e33e4b4"
+      }
+    ],
+    "rules_sha256": "ccaa6749fef31d47e1516f69dacc5cab4163debdb813203be6c67ac6afccdb6b",
+    "task_index_sha256": "e7d4368dc1bea043ddefda68347e0aa6d2d6b5db538463c8a91502acfc80dcd0"
+  },
+  "stage": "QA",
+  "task": "TASK-FX-001"
+}

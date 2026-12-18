@@ -8,14 +8,18 @@ Copy and adapt these templates when creating task artifacts.
 id: TASK-001
 title: Short task title
 level: large          # small | medium | large
-state: REQUIREMENTS   # see state list below
+state: REQUIREMENTS_DRAFT   # see canonical states below
 owner: owner-analyst
 requirements: [REQ-001]
 created: 2026-01-01
 updated: 2026-01-01
 ```
 
-States: `REQUIREMENTS`, `CROSS_FUNCTIONAL_REVIEW`, `PROFILE_REVIEW`, `REQUIREMENTS_REFINEMENT`, `ARCHITECTURE`, `PLAN_VERIFICATION`, `HUMAN_APPROVAL`, `IMPLEMENTATION`, `CODE_REVIEW`, `QA_VERIFICATION`, `VERIFICATION`, `DOCS_SYNC`, `FINAL_APPROVAL`, `DONE`, plus `BLOCKED`, `CHANGE_REQUESTED`, `RETURNED_FOR_FIX`.
+Canonical states (must match `TASK_STATES` in `src/context/task-index.js`):
+
+<!-- sdd:task-states-template -->
+States: `INTAKE`, `REQUIREMENTS_DRAFT`, `REQUIREMENTS_REVIEW`, `COMMENT_RESOLUTION`, `HUMAN_APPROVAL`, `ARCHITECTURE`, `PLAN_REVIEW`, `IMPLEMENTATION`, `CODE_REVIEW`, `QA`, `DOCS_SYNC`, `FINAL_APPROVAL`, `DONE`, `BLOCKED`, `CHANGE_REQUESTED`, `CANCELLED`
+<!-- /sdd:task-states-template -->
 
 ## 01-spec.md
 
@@ -138,13 +142,18 @@ inputs:
 referenced_rules:
   - path: .agents/skills/spec-driven-development/SKILL.md
     sha256: <sha256>
+delta_sections:
+  - section: Requirements
+    requirements: [REQ-001]
+    criteria: [AC-001]
+    sha256: <sha256 of changed section>
 reuse:
   - report: reviews/CF-001-analyst.md
     status: reused
     reason: <why the prior conclusion remains valid>
 ```
 
-Reuse is invalidated by a change to a linked requirement, acceptance criterion, constraint, referenced rule, risk profile or input hash. Store the manifest with the review artifacts.
+One focused review runs per review stage; after findings are resolved there is no automatic full re-review. For a substantial change (changed `REQ`/`AC` identifiers or meaning, scope, constraints, contract/interface/data model, or locked gate artifacts), run a delta-review of only the changed sections and linked IDs and fill `delta_sections` in this manifest. Non-substantial edits are recorded in the resolution only. Reuse is invalidated by a change to a linked requirement, acceptance criterion, constraint, referenced rule, risk profile or input hash. Store the manifest with the review artifacts.
 
 ## 04-qa-report.md
 
@@ -183,7 +192,7 @@ Reuse is invalidated by a change to a linked requirement, acceptance criterion, 
 ## Decision and conditions
 ```
 
-Any change to an approved artifact invalidates the approval and requires a new human approval.
+Any change to an approved artifact invalidates the approval and requires a new human approval. Example fixtures must not fabricate real approvals: mark them `synthetic: true`, `authoritative: false`, use fixed dates, and keep them outside `docs/tasks/` and the specification registry.
 
 ## Change request (`change-requests/CR-###.md`)
 

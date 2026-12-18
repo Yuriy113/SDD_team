@@ -182,3 +182,59 @@ requirements:
     contracts: [docs/tasks/TASK-002-context-index/02-contract.md]
     tests: [TEST-020, TEST-024]
     evidence: [src/context/context-manifest.js, test/context-manifest.test.js]
+  - id: REQ-023
+    title: Упрощённый цикл review и утверждения
+    status: accepted
+    specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
+    tasks: [TASK-003]
+    contracts: [docs/tasks/TASK-003-simplified-workflow-skills/02-contract.md]
+    tests: [TEST-025, TEST-026]
+    evidence: [.agents/skills/spec-driven-development/SKILL.md, test/workflow-docs.test.js]
+  - id: REQ-024
+    title: Контекстно-минимальная передача артефактов в workflow
+    status: accepted
+    specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
+    tasks: [TASK-003]
+    contracts: [docs/tasks/TASK-003-simplified-workflow-skills/02-contract.md]
+    tests: [TEST-027, TEST-028]
+    evidence: [.agents/skills/spec-driven-development/SKILL.md, test/workflow-docs.test.js, test/workflow-fixture.test.js]
+  - id: REQ-025
+    title: Единые имена состояний задачи
+    status: accepted
+    specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
+    tasks: [TASK-003]
+    contracts: [docs/tasks/TASK-003-simplified-workflow-skills/02-contract.md]
+    tests: [TEST-029]
+    evidence: [.agents/skills/spec-driven-development/SKILL.md, .agents/skills/spec-driven-development/references/artifacts.md, test/workflow-docs.test.js]
+  - id: REQ-026
+    title: Сквозной fixture и автопроверка упрощённого сценария
+    status: accepted
+    specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
+    tasks: [TASK-003]
+    contracts: [docs/tasks/TASK-003-simplified-workflow-skills/02-contract.md]
+    tests: [TEST-030, TEST-031]
+    evidence: [test/helpers/workflow-fixture.js, test/workflow-fixture.test.js]
+  - id: REQ-027
+    title: Расширяемость ролей и скиллов сохраняется
+    status: accepted
+    specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
+    tasks: [TASK-003]
+    contracts: [docs/tasks/TASK-003-simplified-workflow-skills/02-contract.md]
+    tests: [TEST-032]
+    evidence: [README.md, test/extensibility.test.js]
+  - id: REQ-028
+    title: Актуальная документация и история
+    status: accepted
+    specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
+    tasks: [TASK-003]
+    contracts: [docs/tasks/TASK-003-simplified-workflow-skills/02-contract.md]
+    tests: [TEST-033, TEST-034]
+    evidence: [README.md, docs/specification-registry.yaml, docs/project-history/CHANGELOG.md, test/workflow-docs.test.js]
+  - id: REQ-029
+    title: Валидные идентификаторы скиллов
+    status: accepted
+    specs: [docs/tasks/TASK-003-simplified-workflow-skills/01-spec.md]
+    tasks: [TASK-003]
+    contracts: [docs/tasks/TASK-003-simplified-workflow-skills/02-contract.md]
+    tests: [TEST-035]
+    evidence: [test/skill-frontmatter.test.js, test/helpers/skill-frontmatter.js, README.md, .agents/skills]

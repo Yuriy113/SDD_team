@@ -1,0 +1,20 @@
+task_id: TASK-003
+gate: final_approval
+decision: approved
+approved_by: human
+approved_at: 2026-12-18T07:18:59Z
+resulting_state: DONE
+locked_artifacts:
+  - path: 01-spec.md
+    version: '0.5'
+    sha256: 2bcabda2c5c7c68d39617f09ac0ab90b7fb6480d8b8843b28480ffa94171e548
+  - path: 02-contract.md
+    version: '0.5'
+    sha256: f72db87b66e21f446cb83cb83b047c35259e0764a664d6b0c5144eaddccaf855
+  - path: 04-qa-report.md
+    version: '1+CR-001-addendum'
+    sha256: aad5102811e772c59a0d65c71bcfd1630ebdd0d5191abcf9d246dbe206b39954
+  - path: reviews/CR-001-CODE-REVIEW-RECHECK.md
+    version: '1'
+    sha256: cc6c92d5874e64a882fa1a016051177fc969a463ddabf01989bcfaca7199a8d3
+note: Human approved final result in session after CR-001 (skill naming fix and automated TEST-035); npm test 36/36; QA passed 0 defects for AC-046–AC-057.

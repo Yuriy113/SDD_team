@@ -1,5 +1,5 @@
 ---
-name: Acceptance Criteria
+name: acceptance-criteria
 description: Define objective, verifiable acceptance criteria for every requirement
 ---
 

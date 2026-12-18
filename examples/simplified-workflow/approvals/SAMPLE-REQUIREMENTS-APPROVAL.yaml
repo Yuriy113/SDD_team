@@ -1,0 +1,12 @@
+task_id: TASK-FX-001
+gate: requirements
+sample: true
+synthetic: true
+authoritative: false
+approver: fixture-owner
+approved_at: 2026-01-01T00:00:00Z
+locked_artifacts:
+  - path: requirements/01-spec.md
+    version: "1"
+    sha256: 9d07268eab18dc1d85204c12149bcf1dee2f01165dbc74d35a9521a274bbfc58
+note: Synthetic example approval; not a real human approval.

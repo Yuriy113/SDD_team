@@ -1,5 +1,5 @@
 ---
-name: Frontend Code Review
+name: frontend-code-review
 description: Review frontend implementation against requirements, states and quality standards
 ---
 

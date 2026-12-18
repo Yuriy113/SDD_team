@@ -1,5 +1,5 @@
 ---
-name: Backend Code Review
+name: backend-code-review
 description: Review backend implementation against contracts, architecture and quality standards
 ---
 

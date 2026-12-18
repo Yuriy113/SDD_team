@@ -1,5 +1,87 @@
 # История изменений SDD_team
 
+## TASK-003 — Final approval
+
+- **Дата:** 2026-12-18
+- **Тип:** `CHORE`
+- **Краткое описание:** человек утвердил итог TASK-003 (включая CR-001: исправление имён всех скиллов и автотест `TEST-035`); задача переведена в `DONE`, approval с locked hashes записан в `approvals/final-approval.yaml`.
+- **Требования:** REQ-023–REQ-029, AC-046–AC-057 (accepted).
+- **Проверка:** `npm test` — 36/36; QA `passed` (0 defects); code review re-check (CR-001) `approved`.
+
+## TASK-003 — CR-001 code review approved, QA addendum passed, docs sync
+
+- **Дата:** 2026-12-18
+- **Тип:** `DOCS`
+- **Краткое описание:** code review CR-001 завершён исправлением findings и re-check (`approved`); QA addendum в `04-qa-report.md` подтвердил AC-056/AC-057 и `TEST-035` (`passed`, 0 defects, `npm test` 36/36); `CURRENT-STATE.md`, changelog и трассировка синхронизированы. Задача в состоянии `FINAL_APPROVAL`, ожидается human final approval.
+- **Требования:** REQ-029, AC-056, AC-057.
+- **Проверка:** `npm test` — 36/36; `reviews/CR-001-CODE-REVIEW-RECHECK.md`; `04-qa-report.md` (CR-001 QA Addendum).
+
+## TASK-003 — CR-001 skill naming and automated validation
+
+- **Дата:** 2026-12-18
+- **Тип:** `BUGFIX`
+- **Краткое описание:** по CR-001 (запрос человека на final approval) frontmatter `name` всех 32 скиллов приведён к id каталога (lowercase-hyphen), обновлены правило и пример в README, добавлены `test/helpers/skill-frontmatter.js` и `test/skill-frontmatter.test.js` (`TEST-035` с негативными кейсами), `TEST-033`/`TEST-034` расширены до REQ-029/AC-056/AC-057, обновлены реестр и трассировка.
+- **Требования:** REQ-029, AC-056, AC-057, NFR-011.
+- **Решения:** DEC-009.
+- **Проверка:** `npm test` — 36/36; delta-review CR-001 approved; ожидаются code review re-check и QA addendum.
+
+## TASK-003 — Independent QA passed and docs sync
+
+- **Дата:** 2026-12-18
+- **Тип:** `DOCS`
+- **Краткое описание:** независимый code review re-check подтвердил исправления (`approved`); независимая QA-проверка подтвердила AC-046–AC-055 (`passed`, 0 defects, `npm test` 33/33); документация, реестр, история и changelog синхронизированы. Задача в состоянии `FINAL_APPROVAL`, ожидается human final approval.
+- **Требования:** REQ-023–REQ-028, NFR-009–NFR-011.
+- **Проверка:** `04-qa-report.md`; `reviews/CODE-REVIEW-RECHECK.md`; `npm test` — 33/33.
+
+## TASK-003 — Code review fixes
+
+- **Дата:** 2026-12-18
+- **Тип:** `REFACTOR`
+- **Краткое описание:** по findings независимого code review усилены проверки: `checkRolePackage` проверяет mapping ID/path, SHA-256 файлов и статус `current`; добавлены негативные проверки путей и tampered manifests; TEST-033 сравнивает точное множество файлов changelog без зависимости от verification-артефактов; обновлены synthetic approvals-валидация, SKILL.md и `CURRENT-STATE.md`. Finding F-08 (статус draft в locked spec/contract) отклонён с обоснованием сохранения approval hashes.
+- **Требования:** REQ-023–REQ-028, NFR-010.
+- **Проверка:** `npm test` — 33/33; ожидается re-check code review.
+
+## TASK-003 — Implementation PLAN-006–PLAN-009
+
+- **Дата:** 2026-12-18
+- **Тип:** `FEATURE`
+- **Краткое описание:** обновлены скиллы workflow (`sdd:review-cycle`, `sdd:task-states`, `sdd:lifecycle`, `sdd:extensibility`, процедура ролевого пакета), шаблоны артефактов и связанные скиллы; создан синтетический fixture `examples/simplified-workflow/` с policy, правилами, sample approvals и pinned manifests; добавлены helper'ы и тесты `TEST-025`–`TEST-034`.
+- **Требования:** REQ-023–REQ-028, NFR-009–NFR-011.
+- **Решения:** DEC-005–DEC-008.
+- **Проверка:** `npm test` — 33/33 (21 существующий тест `TASK-002` + 12 новых проверок workflow/fixture/extensibility); независимый code review выявил findings, исправления внесены и проверены.
+
+## TASK-003 — Plan verification and contract v0.3
+
+- **Дата:** 2026-12-18
+- **Тип:** `DOCS`
+- **Краткое описание:** проведена lightweight plan verification (CHANGES_REQUIRED), findings F-01–F-09 и residual gaps разрешены в `02-contract.md` v0.3 и `01-spec.md` v0.3 (совместимость AC-055 с `validateTaskIndex`, fixture artifact IDs `CONTRACT-FX-001`/`TEST-FX-001`, TEST-032 расширяемость, `baseDirectory`, детерминизм времени/локали, приоритет кодов helper'а, lifecycle markers, селекторы). Target re-check: `READY_FOR_HUMAN_APPROVAL`.
+- **Требования:** REQ-023–REQ-028 (draft v0.3), NFR-009–NFR-011.
+- **Проверка:** human approval ещё не получен; реализация не начата.
+
+## TASK-003 — Architecture contract and implementation plan
+
+- **Дата:** 2026-12-18
+- **Тип:** `DOCS`
+- **Краткое описание:** создан `02-contract.md` v0.1: контракты нормативных блоков review/state, процедура ролевого пакета на существующих API, структура fixture `examples/simplified-workflow/`, helper-контракты, матрица `TEST-025`–`TEST-034`, план PLAN-006–PLAN-010 и решения DEC-005–DEC-008.
+- **Требования:** REQ-023–REQ-028 (draft v0.2), NFR-009–NFR-011.
+- **Проверка:** запланирована lightweight plan verification; human approval отсутствует.
+
+## TASK-003 — Review resolution and requirements v0.2
+
+- **Дата:** 2026-12-18
+- **Тип:** `DOCS`
+- **Краткое описание:** проведён один сфокусированный profile review (system-analyst, architect, qa); findings разрешены в `reviews/RESOLUTION.md`, спецификация обновлена до v0.2: матрица уровней и правило одного review, порог существенности и delta-review, role package через существующие API/статусы `TASK-002`, канонические состояния, структура fixture и негативные проверки, расширяемость, трассировка TEST-ID.
+- **Требования:** REQ-023–REQ-028 (draft v0.2).
+- **Проверка:** повторный полный review не запускался; требуется lightweight plan verification и human approval.
+
+## TASK-003 — Draft simplified workflow requirements
+
+- **Дата:** 2026-12-18
+- **Тип:** `DOCS`
+- **Краткое описание:** созданы draft-требования TASK-003: упрощённый цикл review и утверждения, контекстно-минимальная передача артефактов в workflow, единые имена состояний, сквозной fixture и автопроверка, расширяемость ролей и скиллов, синхронизация документации.
+- **Требования:** REQ-023–REQ-028 (draft v0.1).
+- **Проверка:** задача создана в состоянии `REQUIREMENTS_DRAFT`; human approval отсутствует.
+
 ## TASK-002 — Handoff после завершения
 
 - **Дата:** 2026-12-18
