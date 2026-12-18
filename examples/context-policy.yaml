@@ -1,0 +1,11 @@
+schema_version: 1
+policy_id: context-selection/v1
+rules:
+  - role: architect
+    stage: ARCHITECTURE
+    allow_kinds: [requirements, review-resolution]
+    deny_kinds: [implementation, tests, qa-report]
+  - role: backend-developer
+    stage: IMPLEMENTATION
+    allow_kinds: [requirements, architecture]
+    deny_kinds: [review-resolution, approval]

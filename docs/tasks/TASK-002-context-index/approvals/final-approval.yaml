@@ -1,0 +1,31 @@
+task_id: TASK-002
+gate: final_approval
+decision: approved
+approved_by: human
+approved_at: 2026-12-18T06:47:59Z
+resulting_state: DONE
+scope: task_index_and_context_manifest_library
+verification:
+  tests: 21_passed
+  qa_report: 04-qa-report.md
+  code_review_recheck: reviews/CODE-QA-RECHECK.md
+locked_artifacts:
+  - path: 01-spec.md
+    version: '0.2'
+    sha256: 8de86d0770dbc6edf935466980aae96e58e8a5ec4a9b5ed88043e9747b22b949
+  - path: 02-contract.md
+    version: '0.3'
+    sha256: 83e1e5b509a1c3b749404e4074802bafbdc51225ae19fa27582de5e78d955738
+  - path: 04-qa-report.md
+    version: 1
+    sha256: e9798f8a2f5c7c41988347a9d0989319fae5954f5b7ffddd7e019148aed64209
+  - path: reviews/CODE-QA-RECHECK.md
+    version: 1
+    sha256: a07134682a4733df5532a7ce854fe9554ab7a474f9f8bb71c1fdef6d50a0a095
+implementation_hashes:
+  src/context/artifact-resolver.js: 9c53621638929cb0ff286d812a52d271d7a69e25d3ffe3cde485e5c91fca6b89
+  src/context/context-manifest.js: 3531e4cb995a24b5269700247353ba68e37444774e472f3cd85c93c396b3d74e
+  src/context/context-selector.js: ddcdc496aada1e15824418edeb17e66e9e00acdf4654f539b4b45bf2486b91ee
+  src/context/task-index.js: ac7a03a6d47c3a29954f72803c2e73c75e5d29233bdb502cab5112521e54c4ef
+  package.json: bd7bcd308b33049115ce02cdce9b2ff76dabf187e9ca46023c663910eb1764ec
+  package-lock.json: 5bf60789a98acab04b2d7351f4053be6fa50397372dc91fcbcad54fa17cc1632

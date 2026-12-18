@@ -4,11 +4,17 @@
   "description": "Spec-Driven Development skills and OpenCode plugin bootstrap",
   "type": "module",
   "main": "./.opencode/plugins/sdd.js",
+  "scripts": {
+    "test": "node --test"
+  },
   "keywords": [
     "opencode-plugin",
     "skills",
     "sdd",
     "spec-driven-development",
     "workflow"
-  ]
+  ],
+  "dependencies": {
+    "yaml": "^2.9.0"
+  }
 }

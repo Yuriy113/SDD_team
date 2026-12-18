@@ -1,5 +1,92 @@
 # История изменений SDD_team
 
+## TASK-002 — Handoff после завершения
+
+- **Дата:** 2026-12-18
+- **Тип:** `DOCS`
+- **Краткое описание:** добавлена точка входа `docs/CURRENT-STATE.md` со статусом TASK-002 и предложением следующего шага для возобновления работы без истории чата.
+- **Проверка:** следующий шаг явно отмечен как предложение, а не утверждённая задача.
+
+## TASK-002 — Final approval
+
+- **Дата:** 2026-12-18
+- **Тип:** `CHORE`
+- **Краткое описание:** человек утвердил результат TASK-002; задача переведена в `DONE`.
+- **Требования:** REQ-017–REQ-022 (accepted).
+- **Проверка:** итоговый approval и hashes записаны в `approvals/final-approval.yaml`; QA по AC-040–AC-045 пройден, `npm test` — 21/21.
+
+## TASK-002 — Draft task index and context manifests
+
+- **Дата:** 2026-12-17
+- **Тип:** `FEATURE`
+- **Краткое описание:** создан draft требований и технического контракта для машинного индекса задачи, traceability и role-specific context manifests.
+- **Требования:** REQ-017–REQ-022 (draft v0.1).
+- **Проверка:** контракт содержит компоненты, интерфейсы, failure modes, план реализации и тестовые требования; human approval отсутствует.
+
+## TASK-002 — Refinement of context selection contract
+
+- **Дата:** 2026-12-17
+- **Тип:** `CHORE`
+- **Краткое описание:** findings focused review разрешены в draft v0.2 через versioned role/stage policy, явную семантику file/index artifacts, расширенную traceability и deterministic manifests.
+- **Требования:** REQ-017–REQ-022 (draft v0.2).
+- **Проверка:** System Analyst, Architect и QA завершили один focused review; все findings получили disposition в `reviews/RESOLUTION.md`; human approval отсутствует.
+
+## TASK-002 — Requirements gate approval
+
+- **Дата:** 2026-12-18
+- **Тип:** `CHORE`
+- **Краткое описание:** requirements gate для TASK-002 утверждён человеком; задача переведена из `REQUIREMENTS` в `ARCHITECTURE`.
+- **Требования:** REQ-017–REQ-022 (draft v0.2).
+- **Проверка:** зафиксирован approval в `approvals/requirements-gate.yaml`; реализация не авторизована до завершения архитектуры, plan verification и следующего human approval.
+
+## TASK-002 — Lightweight architecture plan verification
+
+- **Дата:** 2026-12-18
+- **Тип:** `CHORE`
+- **Краткое описание:** выполнена одна упрощённая техническая проверка архитектурного контракта и implementation plan без повторного requirements review.
+- **Требования:** REQ-017–REQ-022 (draft v0.2).
+- **Проверка:** все REQ/AC сопоставлены с компонентами, планом и тестами; YAML, ID и registry paths валидны; blocking findings не обнаружены. Требуется human approval архитектуры перед реализацией.
+
+## TASK-002 — Architecture gate approval
+
+- **Дата:** 2026-12-18
+- **Тип:** `CHORE`
+- **Краткое описание:** архитектура и implementation plan TASK-002 утверждены человеком; задача переведена в `IMPLEMENTATION`.
+- **Требования:** REQ-017–REQ-022 (draft v0.2).
+- **Проверка:** approval зафиксирован в `approvals/architecture-gate.yaml`; реализация ограничена PLAN-001–PLAN-005.
+
+## TASK-002 — PLAN-001 task index validator
+
+- **Дата:** 2026-12-18
+- **Тип:** `FEATURE`
+- **Краткое описание:** реализован dependency-free validator для канонического `00-task.yaml` и базовые негативные проверки.
+- **Требования:** REQ-017.
+- **Проверка:** `npm test` — 5 тестов прошли; проверены обязательные поля, schema version, duplicate IDs, path traversal, missing paths и traceability references.
+
+## TASK-002 — PLAN-002 artifact resolver
+
+- **Дата:** 2026-12-18
+- **Тип:** `FEATURE`
+- **Краткое описание:** реализованы чтение YAML task index и адресный поиск артефактов по ID и traceability; скорректированы пути в индексе TASK-002.
+- **Требования:** REQ-017, REQ-019, REQ-020.
+- **Проверка:** `npm test` — 11 тестов прошли; реальный индекс TASK-002 загружается и разрешает REQ-017.
+
+## TASK-002 — Context selection and manifests
+
+- **Дата:** 2026-12-18
+- **Тип:** `FEATURE`
+- **Краткое описание:** реализованы PLAN-003–PLAN-005: role/stage policy, выбор артефактов и воспроизводимый context manifest с проверкой свежести.
+- **Требования:** REQ-018, REQ-021, REQ-022.
+- **Проверка:** `npm test` — 21 тест прошёл; реальный TASK-002 manifest для архитектора по REQ-017 содержит только `01-spec.md` и имеет статус `current`; hashes approval gates сверены с файлами. Три замечания одного независимого CODE-QA исправлены и покрыты регрессионными тестами.
+
+## TASK-002 — QA and docs sync
+
+- **Дата:** 2026-12-18
+- **Тип:** `CHORE`
+- **Краткое описание:** targeted CODE-QA recheck и QA по AC-040–AC-045 завершены, index и registry синхронизированы; задача передана на final human approval.
+- **Требования:** REQ-017–REQ-022.
+- **Проверка:** `npm test` — 21/21; `04-qa-report.md` — pass в утверждённом scope библиотеки; OpenCode adapter и CLI не входят в TASK-002.
+
 ## TASK-001 — Уточнение глубины ревью
 
 - **Дата:** 2026-12-17

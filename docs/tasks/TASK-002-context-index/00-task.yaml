@@ -1,0 +1,143 @@
+id: TASK-002
+schema_version: 1
+title: Task Index and Context Manifests
+level: medium
+state: DONE
+owner: product-owner
+requirements: [REQ-017, REQ-018, REQ-019, REQ-020, REQ-021, REQ-022]
+created: 2026-12-17
+updated: 2026-12-18
+specification_version: 0.2
+framework_baseline: 424dfa1
+autonomy: supervised
+contract_status: approved
+artifacts:
+  - id: ART-002-SPEC
+    kind: requirements
+    artifact_schema_version: 1
+    path_type: file
+    path: 01-spec.md
+    status: approved
+    version: '0.2'
+    requirements: [REQ-017, REQ-018, REQ-019, REQ-020, REQ-021, REQ-022]
+  - id: ART-002-CONTRACT
+    kind: architecture
+    artifact_schema_version: 1
+    path_type: file
+    path: 02-contract.md
+    status: approved
+    version: '0.3'
+    requirements: [REQ-017, REQ-018, REQ-019, REQ-020, REQ-021, REQ-022]
+  - id: ART-002-CHANGELOG
+    kind: changelog
+    artifact_schema_version: 1
+    path_type: file
+    path: 03-changelog.md
+    status: current
+    version: '0.3'
+  - id: ART-002-REVIEW-RESOLUTION
+    kind: review-resolution
+    artifact_schema_version: 1
+    path_type: file
+    path: reviews/RESOLUTION.md
+    status: resolved
+    version: '0.2'
+  - id: ART-002-REQUIREMENTS-APPROVAL
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/requirements-gate.yaml
+    status: approved
+    version: 1
+  - id: ART-002-PLAN-VERIFICATION
+    kind: plan-verification
+    artifact_schema_version: 1
+    path_type: file
+    path: reviews/PLAN-VERIFICATION.md
+    status: passed
+    version: 1
+  - id: ART-002-ARCHITECTURE-APPROVAL
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/architecture-gate.yaml
+    status: approved
+    version: 1
+  - id: ART-002-CODE-QA
+    kind: review-resolution
+    artifact_schema_version: 1
+    path_type: file
+    path: reviews/CODE-QA-RECHECK.md
+    status: passed
+    version: 1
+  - id: ART-002-QA-REPORT
+    kind: qa-report
+    artifact_schema_version: 1
+    path_type: file
+    path: 04-qa-report.md
+    status: passed
+    version: 1
+  - id: ART-002-FINAL-APPROVAL
+    kind: approval
+    artifact_schema_version: 1
+    path_type: file
+    path: approvals/final-approval.yaml
+    status: approved
+    version: 1
+traceability:
+  requirements:
+    - id: REQ-017
+      acceptance_criteria: [AC-040]
+      artifacts: [ART-002-SPEC, ART-002-CONTRACT]
+    - id: REQ-018
+      acceptance_criteria: [AC-041]
+      artifacts: [ART-002-SPEC, ART-002-CONTRACT]
+    - id: REQ-019
+      acceptance_criteria: [AC-042]
+      artifacts: [ART-002-SPEC, ART-002-CONTRACT]
+    - id: REQ-020
+      acceptance_criteria: [AC-043]
+      artifacts: [ART-002-SPEC, ART-002-CONTRACT]
+    - id: REQ-021
+      acceptance_criteria: [AC-044]
+      artifacts: [ART-002-SPEC, ART-002-CONTRACT]
+    - id: REQ-022
+      acceptance_criteria: [AC-045]
+      artifacts: [ART-002-SPEC, ART-002-CONTRACT]
+  decisions:
+    - id: DEC-002
+      artifacts: [ART-002-CONTRACT]
+    - id: DEC-003
+      artifacts: [ART-002-CONTRACT]
+    - id: DEC-004
+      artifacts: [ART-002-CONTRACT]
+architecture_gate:
+  status: approved
+  approved_by: human
+  approved_at: 2026-12-18T06:34:07Z
+  scope: architecture_and_implementation_plan
+  implementation_authorized: true
+  locked_artifacts:
+    - path: 01-spec.md
+      version: 0.2
+      sha256: 8de86d0770dbc6edf935466980aae96e58e8a5ec4a9b5ed88043e9747b22b949
+    - path: 02-contract.md
+      version: 0.3
+      sha256: 83e1e5b509a1c3b749404e4074802bafbdc51225ae19fa27582de5e78d955738
+    - path: reviews/PLAN-VERIFICATION.md
+      version: 1
+      sha256: 4910767976394ed0fbe14d146ba560bc224d4772942c30f1a0108c6f3b1516d8
+requirements_gate:
+  status: approved
+  approved_by: human
+  approved_at: 2026-12-18T06:27:24Z
+  scope: requirements_refinement_to_architecture
+  implementation_authorized: false
+  locked_artifacts:
+    - path: 01-spec.md
+      sha256: 8de86d0770dbc6edf935466980aae96e58e8a5ec4a9b5ed88043e9747b22b949
+final_approval:
+  status: approved
+  approved_by: human
+  approved_at: 2026-12-18T06:47:59Z
+  record: approvals/final-approval.yaml

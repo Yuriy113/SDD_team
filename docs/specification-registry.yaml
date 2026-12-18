@@ -134,3 +134,51 @@ requirements:
     contracts: []
     tests: []
     evidence: []
+  - id: REQ-017
+    title: Канонический индекс задачи
+    status: accepted
+    specs: [docs/tasks/TASK-002-context-index/01-spec.md]
+    tasks: [TASK-002]
+    contracts: [docs/tasks/TASK-002-context-index/02-contract.md]
+    tests: [TEST-017]
+    evidence: [test/task-index.test.js, src/context/task-index.js]
+  - id: REQ-018
+    title: Выбор контекста по роли и этапу
+    status: accepted
+    specs: [docs/tasks/TASK-002-context-index/01-spec.md]
+    tasks: [TASK-002]
+    contracts: [docs/tasks/TASK-002-context-index/02-contract.md]
+    tests: [TEST-019, TEST-022]
+    evidence: [src/context/context-selector.js, test/context-selector.test.js]
+  - id: REQ-019
+    title: Машинные артефакты по областям
+    status: accepted
+    specs: [docs/tasks/TASK-002-context-index/01-spec.md]
+    tasks: [TASK-002]
+    contracts: [docs/tasks/TASK-002-context-index/02-contract.md]
+    tests: [TEST-018, TEST-023]
+    evidence: [src/context/artifact-resolver.js, test/artifact-resolver.test.js]
+  - id: REQ-020
+    title: Сквозная трассировка
+    status: accepted
+    specs: [docs/tasks/TASK-002-context-index/01-spec.md]
+    tasks: [TASK-002]
+    contracts: [docs/tasks/TASK-002-context-index/02-contract.md]
+    tests: [TEST-018]
+    evidence: [src/context/artifact-resolver.js, test/artifact-resolver.test.js]
+  - id: REQ-021
+    title: Исключение нерелевантного контекста
+    status: accepted
+    specs: [docs/tasks/TASK-002-context-index/01-spec.md]
+    tasks: [TASK-002]
+    contracts: [docs/tasks/TASK-002-context-index/02-contract.md]
+    tests: [TEST-019, TEST-021]
+    evidence: [src/context/context-selector.js, src/context/context-manifest.js, test/context-manifest.test.js]
+  - id: REQ-022
+    title: Воспроизводимость выбора
+    status: accepted
+    specs: [docs/tasks/TASK-002-context-index/01-spec.md]
+    tasks: [TASK-002]
+    contracts: [docs/tasks/TASK-002-context-index/02-contract.md]
+    tests: [TEST-020, TEST-024]
+    evidence: [src/context/context-manifest.js, test/context-manifest.test.js]
